@@ -22,10 +22,16 @@ A browser-based vocabulary trainer with flashcards, quizzes, and spaced review. 
 
 My teammate and I built a Raspberry Pi prototype that matches facial-expression predictions to scents. The scent kept switching as the camera saw a new frame, so I changed the software to vote across five frames before switching. That made it steadier and left me with a harder question: how should someone correct the device when it gets their expression wrong?
 
+## IronPulse Robotics
+
+**Head of Publicity · FIRST Robotics Competition Team 6941**
+
+I joined IronPulse with a camera. I wanted to understand the mechanisms I was filming, so I learned Onshape, machining, and programming and worked on the robot. As Head of Publicity, I led a media team of more than 20 students, planned competition coverage, wrote recruitment features, and ran seven workshops on photography, filming, and editing.
+
 | IronPulse Robotics | ScentSense prototype |
 | :---: | :---: |
 | <img src="assets/ironpulse-team.jpg" width="400" alt="IronPulse teammates gathered behind the Team 6941 flag"> | <img src="assets/scentsense-prototype.jpg" width="400" alt="Two views of the ScentSense prototype showing its enclosure and scent channels"> |
-| [Meet the team](https://yangsy57272.github.io/activity-film.html#ironpulse) | [See the design sketches](https://yangsy57272.github.io/#research) |
+| [See my work with IronPulse](https://yangsy57272.github.io/activity-film.html#ironpulse) | [See the design sketches](https://yangsy57272.github.io/#research) |
 
 ## Questions I’ve worked on
 
