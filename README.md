@@ -1,64 +1,61 @@
 ![Wendy Yang · Code, math, and a camera. A field of red poppies from my photography gallery.](assets/profile-banner.jpg)
 
-I’m Wendy (Shiyi Yang). I build tools for students and like math problems that get easier once I find a better way to represent them. There’s a peeling Citrus Circuits sticker on my laptop. I kept it because a visit to their robotics pit turned into a conversation about how teammates teach each other. On my own team, IronPulse, I’ve spent time on both sides of the camera: working on the robot and filming the people who built it.
+# Shiyi (Wendy) Yang
 
-[Portfolio](https://yangsy57272.github.io/) · [Photography](https://yangsy57272.github.io/photography.html)
+I’m an IB student at Shanghai Pinghe. I build software and hardware, lead a robotics media team, and write about the questions I run into along the way.
 
-## Things I’ve built
+**IronPulse Head of Publicity · TEDxSPS Vice President · HiMCM Team Captain & 2025 Finalist**
 
-### TrueDraft
+[Portfolio](https://yangsy57272.github.io/) · [Projects & research](#engineering--research) · [Leadership & service](#leadership--service) · [Media, arts & athletics](#media-arts--athletics)
 
-I wanted one place to compare colleges, track deadlines and costs, and get feedback on essay drafts in English or Chinese. That became **TrueDraft**, an open-source application planner and essay revision tool.
+## Engineering & research
 
-**[Try TrueDraft](https://yangsy57272.github.io/TrueDraft/)** · [Browse the TypeScript source](https://github.com/yangsy57272/TrueDraft)
+- **TrueDraft · Creator and developer.** Built an open-source college application planner and bilingual essay revision tool. [Live app](https://yangsy57272.github.io/TrueDraft/) · [TypeScript source](https://github.com/yangsy57272/TrueDraft)
+- **Vocab Adventure · Creator and developer.** Built a browser-based vocabulary trainer with flashcards, quizzes, spaced review, and custom word lists. [Live app](https://yangsy57272.github.io/vocab-adventure/) · [Source](https://github.com/yangsy57272/vocab-adventure)
+- **ScentSense · Project lead and software developer.** Led a two-person build, wrote the Raspberry Pi software, integrated four scent channels, and iterated through eight enclosure designs. I added five-frame voting after the scent kept switching with every new camera frame. Zhuqiao Primary School later purchased the prototype. [Prototype and design sketches](https://yangsy57272.github.io/#research)
+- **IronPulse Robotics, FRC Team 6941 · Build team member and scouting lead.** Worked on Onshape CAD, machining, and programming. Led scouting at regional competitions. [Robotics portfolio](https://yangsy57272.github.io/activity-film.html#ironpulse)
+- **ClearPath · Programming and AI system design contributor, finance lead.** Worked on object recognition for our team’s obstacle-clearing robot. After we placed third at MeckUp Quest’s Shanghai selection, I led budgeting for the follow-on proposal. [Project](https://yangsy57272.github.io/activity-film.html#clearpath)
+- **Greenvolt Spark · CAD designer, prototype builder, and business lead.** Handled CAD and prototyping and led market research for a wave-powered coastal sensor concept I built with a teammate. **Conrad Challenge China Silver, Energy & Environment.** [Project](https://yangsy57272.github.io/activity-film.html#greenvolt)
+- **Generation AI · Computer vision developer and research author.** Built a Python pipeline for face alignment and expression classification, with a separate identity-matching module. Wrote the research paper under faculty guidance. [Research](https://yangsy57272.github.io/activity-film.html#generation-ai)
+- **No-three-in-a-line problem · Independent mathematics researcher and sole author.** Used Python to enumerate configurations and proved the maximum number of points on a three-row grid with no three collinear. [Paper](https://yangsy57272.github.io/assets/No-Three-In-Line.pdf)
+- **HiMCM · Team captain and mathematical modeler.** Captained a four-student team modeling how responders search a building under changing smoke and visibility. Our team was one of **49 Finalists among 1,091 teams** in 2025. [Team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf)
+- **USACO · Self-taught competitive programmer.** Solved all three Bronze problems for **1,000/1,000** and earned promotion to Silver.
 
-### Vocab Adventure
-
-A browser-based vocabulary trainer with flashcards, quizzes, and spaced review. You can bring your own word list or start with one of the built-in books.
-
-**[Try Vocab Adventure](https://yangsy57272.github.io/vocab-adventure/)** · [Browse the source](https://github.com/yangsy57272/vocab-adventure)
-
-### ScentSense
-
-My teammate and I built a Raspberry Pi prototype that matches facial-expression predictions to scents. The scent kept switching as the camera saw a new frame, so I changed the software to vote across five frames before switching. That made it steadier and left me with a harder question: how should someone correct the device when it gets their expression wrong?
-
-## IronPulse Robotics
-
-**Head of Publicity · FIRST Robotics Competition Team 6941**
-
-I joined IronPulse with a camera. I wanted to understand the mechanisms I was filming, so I learned Onshape, machining, and programming and worked on the robot. As Head of Publicity, I led a media team of more than 20 students, planned competition coverage, wrote recruitment features, and ran seven workshops on photography, filming, and editing.
-
-| IronPulse Robotics | ScentSense prototype |
+| IronPulse Robotics · Team 6941 | ScentSense · Raspberry Pi prototype |
 | :---: | :---: |
-| <img src="assets/ironpulse-team.jpg" width="400" alt="IronPulse teammates gathered behind the Team 6941 flag"> | <img src="assets/scentsense-prototype.jpg" width="400" alt="Two views of the ScentSense prototype showing its enclosure and scent channels"> |
-| [See my work with IronPulse](https://yangsy57272.github.io/activity-film.html#ironpulse) | [See the design sketches](https://yangsy57272.github.io/#research) |
+| <img src="assets/ironpulse-team.jpg" width="400" alt="IronPulse teammates holding the Team 6941 flag"> | <img src="assets/scentsense-prototype.jpg" width="400" alt="Two views of the ScentSense enclosure and scent channels"> |
 
-## Questions I’ve worked on
+## Leadership & service
 
-- **How many points can you place on a three-row grid without lining up three?** I used Python to search small grids, then used counting and constructions to explain the patterns I found. [Read the paper](https://yangsy57272.github.io/assets/No-Three-In-Line.pdf)
-- **Which floor should firefighters search first?** In our HiMCM model, starting on the most dangerous floor could make the full search take longer. That result pushed me to look more closely at what we’d assumed about smoke and movement. [Read our team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf)
+### IronPulse Robotics
 
-## Onstage and behind the scenes
+- **IronPulse Robotics · Elected Head of Publicity.** Led a **20+ person media team**, ran **seven workshops** on photography, filming, and editing, and produced recruitment and competition coverage. I joined with a camera, then started learning how the mechanisms I filmed actually worked. [Robotics portfolio](https://yangsy57272.github.io/activity-film.html#ironpulse)
 
-**TEDxSPS.** As vice president for our 2026 event, I helped select speakers and coach them through rehearsals. I also worked on the pieces that had to come together on the day, from posters and badges to the film crew and sound checks.
+### Events, teaching & outreach
 
-**He Xu drama production.** I made opening videos, designed projections, and worked on sound. Once the show started, I watched the actors as closely as the cue sheet so the next projection or sound landed with the scene. [Go backstage](https://yangsy57272.github.io/activity-film.html#backstage)
+- **TEDxSPS · Vice President (2026), media and copywriting (2025).** Reviewed **30+ speaker applications** on a three-person panel, coached selected speakers, and coordinated vendors, publicity, filming, and sound for the 2026 event. [Behind the scenes](https://yangsy57272.github.io/activity-film.html#tedx)
+- **PHocus · Senior Editor, formerly Staff Writer.** Wrote features on technology and world affairs, edited younger writers’ work, and ran writing workshops. [Writing and editing](https://yangsy57272.github.io/activity-film.html#phocus)
+- **Public Forum debate · Second speaker and competitor.** **Team Champion and Outstanding Speaker** at the 2024 TOC ASIA Spring Dragon Cup Online Tournament. [Debate](https://yangsy57272.github.io/activity-film.html#public-forum)
+- **Wenyuan Debate Tournament · Debate mentor, workshop designer, and judge.** Translated Asian Parliamentary rules into Chinese, wrote a model case and chair scripts, and judged more than ten practice rounds. [Teaching debate](https://yangsy57272.github.io/activity-film.html#wenyuan)
+- **Tencent Volunteer Teaching Programme · Online English tutor at Fucun School.** Prepared lessons, quizzes, and targeted reviews for Grade 5 and Grade 7 students. [Teaching English](https://yangsy57272.github.io/activity-film.html#fucun)
+- **School Alumni Association · Event coordinator.** Helped run the Jumbo Party, designed the invitation, and wrote the event recap.
+- **Jinqiao Lantern Festival · Robotics club representative.** Introduced visitors to school robotics and wrote a recap of the outreach event.
 
 | TEDxSPS · *Legacy* | He Xu · Onstage |
 | :---: | :---: |
-| <img src="assets/tedxsps-legacy.jpg" width="400" alt="TEDxSPS Legacy poster with a red skyline and a spotlight"> | <img src="assets/he-xu-stage.jpg" width="400" alt="Actors performing in front of a projection at the He Xu drama production"> |
+| <img src="assets/tedxsps-legacy.jpg" width="400" alt="TEDxSPS Legacy poster with a red skyline and a spotlight"> | <img src="assets/he-xu-stage.jpg" width="400" alt="He Xu actors performing in front of a stage projection"> |
 
-## Away from the keyboard
+## Media, arts & athletics
 
-At **PHocus**, my school’s English-language magazine, I went from writing features to editing them and running workshops. One question I like asking younger writers is which detail they keep coming back to. Sometimes that’s where the story should start.
-
-I also play **flag football**. During an exchange with Lincoln High School, we were still getting to know each other when we got on the field together. Playing gave us something to talk about almost immediately.
-
-I take photos and write lyrics, from rap to country and Chinese folk. One of my songs, *Time Machine*, started with the idea of building a time machine out of memories with a friend on the other side of an ocean. The poppies at the top of this page are from my photography gallery.
+- **PH Times · Art Director.** Designed and laid out six issues of the school newspaper.
+- **Pinghe Television (PTV) · Videographer and editor.** Filmed school events and a robotics documentary, and edited video for school productions. [Backstage portfolio](https://yangsy57272.github.io/activity-film.html#backstage)
+- **He Xu drama production · Multimedia lead.** Produced opening videos, designed projections, and ran sound and cues during performances. [Backstage portfolio](https://yangsy57272.github.io/activity-film.html#backstage)
+- **Integirls Shanghai · Official event photographer.** Photographed the March 2025 event celebrating women in mathematics.
+- **English-language essayist.** Earned a **John Locke Science and Technology Commendation** for *Should We Be Polite to ChatGPT?* and a **New York Times Summer Reading Contest Runner-Up** recognition.
+- **Linguistics column · Published contributor.** Wrote for the Apprentice Programme’s linguistics column.
+- **Photographer and lyricist.** I photograph the things I want to remember and write lyrics across rap, country, and Chinese folk. [Photography gallery](https://yangsy57272.github.io/photography.html) · [Songs, including *Time Machine*](https://yangsy57272.github.io/#music)
+- **PH Magician · Flag football player and team captain.** Captained the team to third place at the Shanghai Foreign Friends Series and played in an exchange with Lincoln High School. [On the field](https://yangsy57272.github.io/activity-film.html#flag-football)
 
 | Flag football | Hagia Sophia, Istanbul |
 | :---: | :---: |
 | <img src="assets/flag-football.jpg" width="400" alt="Flag football players sprinting across the field"> | <img src="assets/istanbul-hagia-sophia.jpg" width="400" alt="Hagia Sophia and its minarets photographed from the street"> |
-| [Read about the exchange](https://yangsy57272.github.io/activity-film.html#flag-football) | [Open the photograph](https://yangsy57272.github.io/photography.html#photo-DSC05866) |
-
-[Browse my photos](https://yangsy57272.github.io/photography.html) · [Listen to my songs](https://yangsy57272.github.io/#music)
