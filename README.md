@@ -129,7 +129,7 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
 </picture>
 
 <!-- activity:start -->
-<sub>Generated from GitHub’s API by <a href="https://github.com/yangsy57272/yangsy57272/blob/main/.github/workflows/update-activity.yml">a scheduled workflow</a>, with no third-party stats services.</sub>
+<sub>**53** contributions in the last year · longest streak **5** days · recently pushed: [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [vocab-adventure](https://github.com/yangsy57272/vocab-adventure) · updated 2026-12-08 from GitHub's API</sub>
 <!-- activity:end -->
 
 <br>
