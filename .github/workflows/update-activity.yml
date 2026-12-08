@@ -1,0 +1,59 @@
+# Refreshes the activity panel (assets/generated/activity-*.svg) and the text
+# summary between the activity markers in README.md, from GitHub's API.
+#
+# - No third-party actions beyond actions/checkout, pinned to a full commit SHA.
+# - No dependencies: the script uses Python's standard library on the runner.
+# - Uses the built-in GITHUB_TOKEN, which can read public contribution data.
+#   Optionally add a repository secret PROFILE_STATS_TOKEN (a fine-grained token
+#   with no repository access, read-only) if the built-in token is ever refused.
+# - Commits only when the output changed. Commits are authored by
+#   github-actions[bot], so they never count towards the profile's contributions.
+name: Update activity
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # daily, 04:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_activity.py
+      - .github/workflows/update-activity.yml
+
+permissions: {}
+
+concurrency:
+  group: update-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # commit the regenerated files; nothing else
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+
+      - name: Test the renderer
+        run: python3 -m unittest discover -s tests
+
+      - name: Generate activity panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: python3 scripts/update_activity.py
+
+      - name: Commit if changed
+        run: |
+          git add assets/generated README.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh activity panel"
+          git push
