@@ -84,6 +84,13 @@ class Face:
         self.glyphs = font.getGlyphSet()
         self.order = font.getGlyphOrder()
 
+    def width(self, s: str, size: float, tracking: float = 0.0) -> float:
+        buf = hb.Buffer()
+        buf.add_str(s)
+        buf.guess_segment_properties()
+        hb.shape(self.hb_font, buf, {"kern": True, "liga": True, "calt": False})
+        return sum(p.x_advance for p in buf.glyph_positions) * size / self.upem + tracking * (len(s) - 1)
+
     def text(self, s: str, size: float, x: float, y: float, fill: str,
              tracking: float = 0.0, anchor: str = "start") -> str:
         buf = hb.Buffer()
@@ -298,7 +305,7 @@ def build_signature(t: dict, f: dict[str, Face]) -> str:
         '<defs>' + fade_mask("lf", box, 0.03, 0.42) + '</defs>',
         f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="20" fill="{t["surface"]}" '
         f'stroke="{t["border"]}"/>',
-        f["mono_md"].text("FIG. 01 — NO THREE IN A LINE", 13, 64, 68, t["accent"], 2),
+        f["mono_md"].text("FIG. 02 — NO THREE IN A LINE", 13, 64, 68, t["accent"], 2),
         f["mono"].text("f(3, n) = min(2n, 6)", 13, W - 64, 68, t["muted"], 0.4, "end"),
         lattice(cols, x0, yb, px, py, UNIVERSAL, t, dot=3, pt=8, line_box=box, fade="lf",
                 line_opacity=0.34, line_width=1.1),

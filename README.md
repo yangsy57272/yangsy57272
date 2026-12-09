@@ -36,6 +36,13 @@ Most of what I make sits where three things meet: software people actually use, 
 
 Students build a profile, explore 1,573 U.S. colleges plus programmes in five other systems, and get Reach / Target / Safety suggestions with the evidence shown: admit rate, score position, graduation rate. Deadlines are filled automatically only when two official publications agree. Optional AI feedback quotes the student’s own sentences and turns them into a revision plan, in English, Chinese or both. It never writes the essay. English and Simplified Chinese interfaces; desktop builds for Windows, macOS and Linux.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures/truedraft-flow-dark.svg">
+  <img src="assets/figures/truedraft-flow-light.svg" width="100%" alt="TrueDraft in six steps: profile, majors, colleges, fit, plan and essays. College figures come from the Common Data Set and U.S. Department of Education data, and an optional AI coach asks for consent, quotes the student’s own sentences and never writes the essay.">
+</picture>
+
+<sub>**Fig. 01.** The student’s path through TrueDraft, as described in its [README](https://github.com/yangsy57272/TrueDraft#what-you-can-do). Colleges and fit draw on sourced data; AI coaching is optional and asks first.</sub>
+
 `TypeScript` `Next.js` `React` `SQLite / PostgreSQL` `Drizzle ORM` `Tailwind CSS` `Anthropic SDK` `OpenAI-compatible APIs` `Vitest` `Playwright` `axe-core` `GitHub Actions`
 
 [Interactive demo](https://yangsy57272.github.io/TrueDraft/demo.html) · [Product overview](https://yangsy57272.github.io/TrueDraft/) · [Repository](https://github.com/yangsy57272/TrueDraft) · [Releases](https://github.com/yangsy57272/TrueDraft/releases) <br>
@@ -83,13 +90,34 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
   <img src="assets/signature/no-three-in-line-light.svg" width="100%" alt="Six points on a three-row grid, at columns {1,2}, {0,2} and {0,1}. All fifteen lines through pairs of points are drawn and none passes through a third point. Below, the four symmetric images of one configuration, and the number of configurations up to symmetry rising from 1 at n = 3 to 1,397,685 at n = 20.">
 </picture>
 
-<sub>**Fig. 01.** The six-point construction from my paper on the no-three-in-line problem. On a grid with three rows, three points are collinear exactly when their column indices form an arithmetic progression, so checking a configuration comes down to one test: <code>(A + C) ∩ 2B = ∅</code>. The same six points work for every width <i>n</i> ≥ 3, which proves <i>f</i>(3, <i>n</i>) = min(2<i>n</i>, 6). Every number in the figure is recomputed by [`verify_no_three_in_line.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py).</sub>
+<sub>**Fig. 02.** The six-point construction from my paper on the no-three-in-line problem. On a grid with three rows, three points are collinear exactly when their column indices form an arithmetic progression, so checking a configuration comes down to one test: <code>(A + C) ∩ 2B = ∅</code>. The same six points work for every width <i>n</i> ≥ 3, which proves <i>f</i>(3, <i>n</i>) = min(2<i>n</i>, 6). Every number in the figure is recomputed by [`verify_no_three_in_line.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py).</sub>
 
 **How I approach a problem**
 
 - **Change the representation before adding effort.** On a 3 × *n* grid, a geometric question about lines became an arithmetic one about sumsets. That reduction made a complete proof possible and turned enumeration into a quick set-disjointness check.
 - **Let computation check what intuition can’t.** I enumerated every extremal configuration up to 20 columns (5,560,500 of them, or 1,397,685 up to symmetry). I used canonical labelling instead of dividing by the group size, because symmetric layouts sit in smaller orbits.
 - **Ask what a model assumes once it leaves the lab.** ScentSense’s output flickered with every camera frame, so it now votes across five frames before switching. In HiMCM, our model showed that searching the most dangerous floor first can make the whole search take longer. That sent us back to our assumptions about the building.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures/himcm-2025-sweep-dark.svg">
+  <img src="assets/figures/himcm-2025-sweep-light.svg" width="100%" alt="Baseline office floor from the HiMCM 2025 paper on a 2 metre grid, with three rooms on each side of a hallway and an exit at each end. Responder A clears rooms 1, 2 and 3 in 28 seconds, responder B clears rooms 6, 5 and 4 in 30 seconds, and the floor is confirmed clear at 34 seconds.">
+</picture>
+
+<sub>**Fig. 03.** The baseline case from our HiMCM 2025 agent-based model, redrawn from section 5.2 of the [team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf). The refined model then adds smoke, moving occupants and spreading hazards.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures/himcm-2024-lifecycle-dark.svg">
+  <img src="assets/figures/himcm-2024-lifecycle-light.svg" width="100%" alt="The HiMCM 2024 model splits computing hardware’s life into manufacturing, transportation, usage and end of life. In the usage stage, CPU, GPU and RAM power are moving averages so chip generations overlap; an illustrative chart shows three generations handing over. Outputs are CO2 emissions and water use projected to 2030.">
+</picture>
+
+<sub>**Fig. 04.** The four-stage lifecycle behind our HiMCM 2024 [team paper](https://yangsy57272.github.io/assets/HiMCM-2024-Paper.pdf). The generation chart illustrates the idea; its curves are not data.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures/scentsense-vote-dark.svg">
+  <img src="assets/figures/scentsense-vote-light.svg" width="100%" alt="ScentSense pipeline: camera, expression model, a vote over five frames, then one of four scent channels. In an illustrative run of twenty frames, raw predictions change eleven times; after the vote the output changes once.">
+</picture>
+
+<sub>**Fig. 05.** Why ScentSense votes before it switches. The frames are illustrative; the output row is computed from them by [`build_figures.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/build_figures.py).</sub>
 
 | Work | Role | What it involved | Read |
 | :-- | :-- | :-- | :-- |
