@@ -74,7 +74,8 @@ font files, so it uses system font stacks for its small labels.
 | Component | File(s) | Size | Notes |
 | :-- | :-- | :-- | :-- |
 | Hero banner | `assets/banner/hero-{light,dark}.svg` | 1200 × 440 | Name, roles, headline; universal construction on a 3 × 7 lattice with its 15 pair lines fading into a dot field |
-| Signature figure | `assets/signature/no-three-in-line-{light,dark}.svg` | 1200 × 640 | Fig. 01: construction on 3 × 14, its derivation, the orbit under {id, H, V, HV}, and N(n) on a log scale |
+| Signature figure | `assets/signature/no-three-in-line-{light,dark}.svg` | 1200 × 640 | Fig. 02: construction on 3 × 14, its derivation, the orbit under {id, H, V, HV}, and N(n) on a log scale |
+| Explanatory figures | `assets/figures/<name>-{light,dark}.svg` | 1200 × 420–470 | Fig. 01 TrueDraft end to end; Fig. 03 HiMCM 2025 baseline sweep (redrawn from the paper’s floor plan and section 5.2); Fig. 04 HiMCM 2024 lifecycle; Fig. 05 ScentSense five-frame vote. Anything illustrative is labelled as such inside the figure |
 | Project cards | `assets/projects/<slug>-{light,dark}.jpg` | 830 × 420 and 410 × 330 at 2× | Live screenshot in a neutral window frame. JPEG corners are filled with GitHub’s page colour |
 | Activity panel | `assets/generated/activity-{light,dark}.svg` | 880 × 330 | Generated daily; heatmap in five accent opacities |
 | Toolkit icons | `assets/icons/*.svg` | 24 × 24, shown at 18 | 1.75 px strokes, round caps, one colour |
