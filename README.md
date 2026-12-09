@@ -45,8 +45,8 @@ Students build a profile, explore 1,573 U.S. colleges plus programmes in five ot
 
 `TypeScript` `Next.js` `React` `SQLite / PostgreSQL` `Drizzle ORM` `Tailwind CSS` `Anthropic SDK` `OpenAI-compatible APIs` `Vitest` `Playwright` `axe-core` `GitHub Actions`
 
-[Interactive demo](https://yangsy57272.github.io/TrueDraft/demo.html) · [Product overview](https://yangsy57272.github.io/TrueDraft/) · [Repository](https://github.com/yangsy57272/TrueDraft) · [Releases](https://github.com/yangsy57272/TrueDraft/releases) <br>
-<sub>Status: active. Latest desktop release 0.2.0; 0.2.1 prepared on `main`. MIT licensed, with drafts encrypted at rest and no third-party analytics.</sub>
+[Interactive demo](https://yangsy57272.github.io/TrueDraft/demo.html) · [Product overview](https://yangsy57272.github.io/TrueDraft/) · [Repository](https://github.com/yangsy57272/TrueDraft) · [Latest desktop release](https://github.com/yangsy57272/TrueDraft/releases/latest) <br>
+<sub>Status: active. MIT licensed, with drafts encrypted at rest and no third-party analytics.</sub>
 
 <br>
 
