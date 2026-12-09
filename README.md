@@ -157,7 +157,7 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
 </picture>
 
 <!-- activity:start -->
-<sub>**53** contributions in the last year · longest streak **5** days · recently pushed: [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [vocab-adventure](https://github.com/yangsy57272/vocab-adventure) · updated 2026-12-08 from GitHub's API</sub>
+<sub>**65** contributions in the last year · longest streak **5** days · recently pushed: [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [vocab-adventure](https://github.com/yangsy57272/vocab-adventure) · updated 2026-12-09 from GitHub's API</sub>
 <!-- activity:end -->
 
 <br>
