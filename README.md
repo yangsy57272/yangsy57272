@@ -157,7 +157,7 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
 </picture>
 
 <!-- activity:start -->
-<sub>**98** contributions in the last year · longest streak **5** days · recently pushed: [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · updated 2026-12-24 from GitHub's API</sub>
+<sub>**98** contributions in the last year · longest streak **5** days · recently pushed: [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · updated 2026-12-25 from GitHub's API</sub>
 <!-- activity:end -->
 
 <br>
