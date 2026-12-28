@@ -38,16 +38,16 @@ const THEMES = {
 
 // width/height are the card's CSS size; rendered at 2x for sharp text.
 const PROJECTS = [
-  { slug: 'truedraft', index: '01', kind: 'WRITING STUDIO', title: 'TrueDraft', status: 'OPEN SOURCE',
+  { slug: 'truedraft-studio', index: '01', kind: 'WRITING STUDIO', title: 'TrueDraft', status: 'OPEN SOURCE',
     imageUrl: 'https://yangsy57272.github.io/TrueDraft/writing-workspace.jpg',
     accent: { light: '#1C684F', dark: '#82C6AC' }, width: 410, height: 310 },
   { slug: 'collegeatlas', index: '02', kind: 'APPLICATION PLANNER', title: 'CollegeAtlas', status: 'OPEN SOURCE',
     imageUrl: 'https://yangsy57272.github.io/CollegeAtlas/discovery/action-centre.jpg',
     accent: { light: '#2C5288', dark: '#9BBCEA' }, width: 410, height: 310 },
-  { slug: 'vocab-adventure', index: '03', kind: 'LEARNING TOOL', title: 'Vocab Adventure', status: 'LIVE',
+  { slug: 'vocab-adventure-dashboard', index: '03', kind: 'LEARNING TOOL', title: 'Vocab Adventure', status: 'LIVE',
     url: 'https://yangsy57272.github.io/vocab-adventure/',
     viewport: { width: 1180, height: 820 }, clip: null, width: 410, height: 310 },
-  { slug: 'personal-website', index: '04', kind: 'PORTFOLIO', title: 'Personal Website', status: 'LIVE',
+  { slug: 'personal-website-home', index: '04', kind: 'PORTFOLIO', title: 'Personal Website', status: 'LIVE',
     url: 'https://yangsy57272.github.io/',
     viewport: { width: 1440, height: 900 }, clip: { x: 250, y: 120, width: 700, height: 600 }, width: 410, height: 310 },
 ];

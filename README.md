@@ -21,8 +21,8 @@ A pile of college deadlines and essay drafts led to two independent products: **
 
 <p>
   <a href="https://yangsy57272.github.io/TrueDraft/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/truedraft-dark.jpg">
-    <img src="assets/projects/truedraft-light.jpg" width="49%" alt="TrueDraft writing workspace with fictional personal statement and supplemental essay drafts, material counts and writing tools">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/truedraft-studio-dark.jpg">
+    <img src="assets/projects/truedraft-studio-light.jpg" width="49%" alt="TrueDraft writing workspace with fictional personal statement and supplemental essay drafts, material counts and writing tools">
   </picture></a>
   <a href="https://yangsy57272.github.io/CollegeAtlas/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/collegeatlas-dark.jpg">
@@ -46,12 +46,12 @@ Source-linked university research, major exploration, college lists, deadline tr
 
 <p>
   <a href="https://yangsy57272.github.io/vocab-adventure/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/vocab-adventure-dark.jpg">
-    <img src="assets/projects/vocab-adventure-light.jpg" width="49%" alt="Vocab Adventure dashboard with a daily goal, known-word ring and reviews due">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/vocab-adventure-dashboard-dark.jpg">
+    <img src="assets/projects/vocab-adventure-dashboard-light.jpg" width="49%" alt="Vocab Adventure dashboard with a daily goal, known-word ring and reviews due">
   </picture></a>
   <a href="https://yangsy57272.github.io/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/personal-website-dark.jpg">
-    <img src="assets/projects/personal-website-light.jpg" width="49%" alt="Personal website introducing Wendy with editorial typography">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/personal-website-home-dark.jpg">
+    <img src="assets/projects/personal-website-home-light.jpg" width="49%" alt="Personal website introducing Wendy with editorial typography">
   </picture></a>
 </p>
 
