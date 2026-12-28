@@ -1,5 +1,7 @@
 # Profile audit, December 2026
 
+> Historical baseline audit from the original profile design. TrueDraft and CollegeAtlas now ship separately; consult the current profile README and project repositories for active links, versions and metadata.
+
 An audit of the public GitHub account `yangsy57272`, its four public repositories and
 <https://yangsy57272.github.io/>, carried out before the redesign on the
 `redesign/developer-identity` branch.

@@ -5,7 +5,7 @@ README.md                         profile homepage
 assets/
   banner/      hero-{light,dark}.svg                 built by scripts/build_brand.py
   signature/   no-three-in-line-{light,dark}.svg     built by scripts/build_brand.py
-  figures/     Fig. 01, 03, 04, 05 (light and dark)  built by scripts/build_figures.py
+  figures/     Historical Fig. 01, Fig. 03–05 (light and dark)  built by scripts/build_figures.py
   brand/       monogram-{light,dark}.svg, avatar.*   built by scripts/build_brand.py
   icons/       toolkit glyphs                        built by scripts/build_brand.py
   projects/    <slug>-{light,dark}.jpg               built by scripts/render_project_cards.mjs
@@ -14,7 +14,7 @@ assets/
 scripts/
   build_brand.py                  static SVG assets (local, needs fonts)
   build_figures.py                explanatory figures, sharing build_brand.py's fonts and tokens
-  render_project_cards.mjs        project cards from live screenshots (local, needs Playwright)
+  render_project_cards.mjs        project cards from public UI images and deployed pages (local, needs Playwright)
   update_activity.py              activity panel + README summary (CI, standard library only)
   verify_no_three_in_line.py      re-derives every number in the signature figure
 tests/test_update_activity.py     unit tests for the activity script (synthetic data)

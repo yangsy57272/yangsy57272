@@ -13,42 +13,36 @@
   <a href="https://yangsy57272.github.io/assets/No-Three-In-Line.pdf">Latest paper</a>
 </p>
 
-I’m Wendy (Shiyi Yang), an IB Diploma student in Shanghai. I like problems that change shape once you find the right representation. A question about points on a grid turned into a question about sums of sets. A pile of college deadlines and essay drafts turned into [TrueDraft](https://github.com/yangsy57272/TrueDraft), an open-source planner that shows where every number comes from.
+I’m Wendy (Shiyi Yang), an IB Diploma student in Shanghai. I like problems that change shape once you find the right representation. I build open-source tools for students, explore mathematics through code, and work on robotics and applied AI.
 
-Most of what I make sits where three things meet: software people actually use, mathematics that can be checked, and hardware that has to keep working outside a controlled demo.
-
-<sub>Software engineering · applied AI · computational mathematics · mathematical modeling · algorithms and optimization · human-centered products · robotics and physical computing</sub>
-
-<br>
+A pile of college deadlines and essay drafts led to two independent products: **TrueDraft** for writing and **CollegeAtlas** for application planning. Both are free, bilingual desktop apps with public learning tools and source code.
 
 ## Selected work
 
-<a href="https://yangsy57272.github.io/TrueDraft/demo.html">
-  <picture>
+<p>
+  <a href="https://yangsy57272.github.io/TrueDraft/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/truedraft-dark.jpg">
-    <img src="assets/projects/truedraft-light.jpg" width="100%" alt="TrueDraft interactive demo: a college application planner opening with the headline “A little less overwhelm. A lot more direction.”">
-  </picture>
-</a>
+    <img src="assets/projects/truedraft-light.jpg" width="49%" alt="TrueDraft writing workspace with fictional personal statement and supplemental essay drafts, material counts and writing tools">
+  </picture></a>
+  <a href="https://yangsy57272.github.io/CollegeAtlas/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/collegeatlas-dark.jpg">
+    <img src="assets/projects/collegeatlas-light.jpg" width="49%" alt="CollegeAtlas application action centre with a fictional school list, missing-deadline notice and timed daily tasks">
+  </picture></a>
+</p>
 
-### TrueDraft
+### [TrueDraft](https://github.com/yangsy57272/TrueDraft) · Writing studio
 
-**A college application planner and essay coach that keeps the student’s own voice at the center and shows the source behind every number.**
+Free personal statement and supplemental essay workspace. Students can explore school-specific prompts, practice with guided worksheets, study original annotated model essays, and organize private drafts and references. Optional AI coaching supports student-owned writing.
 
-Students build a profile, explore 1,573 U.S. colleges plus programmes in five other systems, and get Reach / Target / Safety suggestions with the evidence shown: admit rate, score position, graduation rate. Deadlines are filled automatically only when two official publications agree. Optional AI feedback quotes the student’s own sentences and turns them into a revision plan, in English, Chinese or both. It never writes the essay. English and Simplified Chinese interfaces; desktop builds for Windows, macOS and Linux.
+[Product website](https://yangsy57272.github.io/TrueDraft/) · [Writing lab](https://yangsy57272.github.io/TrueDraft/writing.html) · [School prompt library](https://yangsy57272.github.io/TrueDraft/supplements.html) · [Download](https://github.com/yangsy57272/TrueDraft/releases/latest)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/figures/truedraft-flow-dark.svg">
-  <img src="assets/figures/truedraft-flow-light.svg" width="100%" alt="TrueDraft in six steps: profile, majors, colleges, fit, plan and essays. College figures come from the Common Data Set and U.S. Department of Education data, and an optional AI coach asks for consent, quotes the student’s own sentences and never writes the essay.">
-</picture>
+### [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · Application planner
 
-<sub>**Fig. 01.** The student’s path through TrueDraft, as described in its [README](https://github.com/yangsy57272/TrueDraft#what-you-can-do). Colleges and fit draw on sourced data; AI coaching is optional and asks first.</sub>
+Source-linked university research, major exploration, college lists, deadline tracking, budgets and daily action plans for six application systems. The action centre surfaces missing requirements and helps students prioritize their time.
 
-`TypeScript` `Next.js` `React` `SQLite / PostgreSQL` `Drizzle ORM` `Tailwind CSS` `Anthropic SDK` `OpenAI-compatible APIs` `Vitest` `Playwright` `axe-core` `GitHub Actions`
+[Product website](https://yangsy57272.github.io/CollegeAtlas/) · [Interactive demo](https://yangsy57272.github.io/CollegeAtlas/demo.html) · [Download](https://github.com/yangsy57272/CollegeAtlas/releases/latest)
 
-[Interactive demo](https://yangsy57272.github.io/TrueDraft/demo.html) · [Product overview](https://yangsy57272.github.io/TrueDraft/) · [Repository](https://github.com/yangsy57272/TrueDraft) · [Latest desktop release](https://github.com/yangsy57272/TrueDraft/releases/latest) <br>
-<sub>Status: active. MIT licensed, with drafts encrypted at rest and no third-party analytics.</sub>
-
-<br>
+<sub>Both products: TypeScript · Next.js · React · SQLite · Playwright · GitHub Actions · MIT · English + Simplified Chinese · macOS, Windows and Linux</sub>
 
 <p>
   <a href="https://yangsy57272.github.io/vocab-adventure/"><picture>
@@ -57,40 +51,41 @@ Students build a profile, explore 1,573 U.S. colleges plus programmes in five ot
   </picture></a>
   <a href="https://yangsy57272.github.io/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/personal-website-dark.jpg">
-    <img src="assets/projects/personal-website-light.jpg" width="49%" alt="Personal website hero reading “Hi, I’m Wendy.” in a serif typeface">
+    <img src="assets/projects/personal-website-light.jpg" width="49%" alt="Personal website introducing Wendy with editorial typography">
   </picture></a>
 </p>
 
-### Vocab Adventure
+### [Vocab Adventure](https://github.com/yangsy57272/vocab-adventure)
 
-**A vocabulary trainer that schedules what you forget, needs no account, and keeps everything in your own browser.**
+A browser-based vocabulary trainer with flashcards, spaced review, quizzes, custom word lists and a study dashboard. It works locally without an account. [Open the app](https://yangsy57272.github.io/vocab-adventure/).
 
-Seven built-in books plus any word list you paste or import, with flashcards, four quiz modes, mistake tracking and spaced review (1, 3, 7, 14, then 30 days). A study dashboard shows a 28-day activity calendar, daily goals and quiz accuracy. It is a single static page: no backend, no build step, nothing uploaded.
+### [Personal website](https://github.com/yangsy57272/yangsy57272.github.io)
 
-`JavaScript` `HTML` `CSS` `localStorage` `Python (data build scripts)` `Playwright`
-
-[Open the app](https://yangsy57272.github.io/vocab-adventure/) · [Repository](https://github.com/yangsy57272/vocab-adventure) &nbsp;<sub>Status: live</sub>
-
-### Personal Website
-
-**A hand-built portfolio that reads like a notebook: projects, papers, photographs and songs, connected by the questions behind them.**
-
-No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>⌘K</kbd>), a keyboard-accessible photo lightbox across four collections, and the full papers behind the research below.
-
-`HTML` `CSS` `JavaScript` `GitHub Pages`
-
-[Visit](https://yangsy57272.github.io/) · [Repository](https://github.com/yangsy57272/yangsy57272.github.io) &nbsp;<sub>Status: live</sub>
-
-<br>
+A hand-built portfolio for my projects, papers, photography and songs, with a searchable command palette and keyboard-accessible galleries. [Visit the website](https://yangsy57272.github.io/).
 
 ## Research & experiments
+
+### No-three-in-a-line on 3 × *n* grids
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/signature/no-three-in-line-dark.svg">
   <img src="assets/signature/no-three-in-line-light.svg" width="100%" alt="Six points on a three-row grid, at columns {1,2}, {0,2} and {0,1}. All fifteen lines through pairs of points are drawn and none passes through a third point. Below, the four symmetric images of one configuration, and the number of configurations up to symmetry rising from 1 at n = 3 to 1,397,685 at n = 20.">
 </picture>
 
-<sub>**Fig. 02.** The six-point construction from my paper on the no-three-in-line problem. On a grid with three rows, three points are collinear exactly when their column indices form an arithmetic progression, so checking a configuration comes down to one test: <code>(A + C) ∩ 2B = ∅</code>. The same six points work for every width <i>n</i> ≥ 3, which proves <i>f</i>(3, <i>n</i>) = min(2<i>n</i>, 6). Every number in the figure is recomputed by [`verify_no_three_in_line.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py).</sub>
+<sub>**Six-point construction.** From my paper on the no-three-in-line problem. On a grid with three rows, three points are collinear exactly when their column indices form an arithmetic progression, so checking a configuration comes down to one test: <code>(A + C) ∩ 2B = ∅</code>. The same six points work for every width <i>n</i> ≥ 3, which proves <i>f</i>(3, <i>n</i>) = min(2<i>n</i>, 6). Every number in the figure is recomputed by [`verify_no_three_in_line.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py).</sub>
+
+
+[Read the paper](https://yangsy57272.github.io/assets/No-Three-In-Line.pdf) · [Reproduce the computational verification](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py)
+
+**Selected projects**
+
+- **HiMCM 2025 — building evacuation and search.** Team captain and modeler; finalist, 49 of 1,091 teams. [Team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf)
+- **HiMCM 2024 — computing's environmental footprint.** Team captain; modeled carbon and water use across the hardware lifecycle. [Team paper](https://yangsy57272.github.io/assets/HiMCM-2024-Paper.pdf)
+- **ScentSense — computer vision and physical computing.** Project lead and software developer. Built an expression-classification pipeline and scent-channel prototype with Python, EfficientNet-B0 and Raspberry Pi. [Project details](https://yangsy57272.github.io/#research)
+- **IronPulse Robotics · FRC 6941.** Build team and scouting lead, with CAD, machining and programming. [Robotics portfolio](https://yangsy57272.github.io/activity-film.html#ironpulse)
+
+<details>
+<summary><b>More research, methods and diagrams</b></summary>
 
 **How I approach a problem**
 
@@ -103,21 +98,21 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
   <img src="assets/figures/himcm-2025-sweep-light.svg" width="100%" alt="Baseline office floor from the HiMCM 2025 paper on a 2 metre grid, with three rooms on each side of a hallway and an exit at each end. Responder A clears rooms 1, 2 and 3 in 28 seconds, responder B clears rooms 6, 5 and 4 in 30 seconds, and the floor is confirmed clear at 34 seconds.">
 </picture>
 
-<sub>**Fig. 03.** The baseline case from our HiMCM 2025 agent-based model, redrawn from section 5.2 of the [team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf). The refined model then adds smoke, moving occupants and spreading hazards.</sub>
+<sub>**HiMCM 2025.** The baseline case from our HiMCM 2025 agent-based model, redrawn from section 5.2 of the [team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf). The refined model then adds smoke, moving occupants and spreading hazards.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/himcm-2024-lifecycle-dark.svg">
   <img src="assets/figures/himcm-2024-lifecycle-light.svg" width="100%" alt="The HiMCM 2024 model splits computing hardware’s life into manufacturing, transportation, usage and end of life. In the usage stage, CPU, GPU and RAM power are moving averages so chip generations overlap; an illustrative chart shows three generations handing over. Outputs are CO2 emissions and water use projected to 2030.">
 </picture>
 
-<sub>**Fig. 04.** The four-stage lifecycle behind our HiMCM 2024 [team paper](https://yangsy57272.github.io/assets/HiMCM-2024-Paper.pdf). The generation chart illustrates the idea; its curves are not data.</sub>
+<sub>**HiMCM 2024.** The four-stage lifecycle behind our HiMCM 2024 [team paper](https://yangsy57272.github.io/assets/HiMCM-2024-Paper.pdf). The generation chart illustrates the idea; its curves are not data.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/scentsense-vote-dark.svg">
   <img src="assets/figures/scentsense-vote-light.svg" width="100%" alt="ScentSense pipeline: camera, expression model, a vote over five frames, then one of four scent channels. In an illustrative run of twenty frames, raw predictions change eleven times; after the vote the output changes once.">
 </picture>
 
-<sub>**Fig. 05.** Why ScentSense votes before it switches. The frames are illustrative; the output row is computed from them by [`build_figures.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/build_figures.py).</sub>
+<sub>**ScentSense.** Why ScentSense votes before it switches. The frames are illustrative; the output row is computed from them by [`build_figures.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/build_figures.py).</sub>
 
 | Work | Role | What it involved | Read |
 | :-- | :-- | :-- | :-- |
@@ -134,22 +129,34 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
 
 <br>
 
+</details>
+
 ## Toolkit
+
+**Software** — TypeScript, Python, JavaScript, Next.js, React, SQLite, GitHub Actions, Vitest and Playwright.
+
+**Research & hardware** — combinatorial enumeration, mathematical modeling, computer vision, CAD, Raspberry Pi and robotics.
+
+<details>
+<summary><b>Technical stack by discipline</b></summary>
 
 <sub>Grouped by discipline, listing only what shows up in my published work.</sub>
 
 | Discipline | Tools | Where it shows up |
 | :-- | :-- | :-- |
-| <img src="assets/icons/languages.svg" width="18" height="18" alt="" align="top">&nbsp; **Languages** | TypeScript · Python · JavaScript · HTML / CSS · SQL | TrueDraft, research code, Vocab Adventure |
-| <img src="assets/icons/product.svg" width="18" height="18" alt="" align="top">&nbsp; **Product engineering** | Next.js · React · Tailwind CSS · Radix UI · Zod · Drizzle ORM · SQLite · PostgreSQL · Better Auth | TrueDraft |
+| <img src="assets/icons/languages.svg" width="18" height="18" alt="" align="top">&nbsp; **Languages** | TypeScript · Python · JavaScript · HTML / CSS · SQL | TrueDraft, CollegeAtlas, research code, Vocab Adventure |
+| <img src="assets/icons/product.svg" width="18" height="18" alt="" align="top">&nbsp; **Product engineering** | Next.js · React · Tailwind CSS · Radix UI · Zod · Drizzle ORM · SQLite · PostgreSQL · Better Auth | TrueDraft, CollegeAtlas |
 | <img src="assets/icons/math.svg" width="18" height="18" alt="" align="top">&nbsp; **Computational mathematics** | Exhaustive enumeration · symmetry reduction · mathematical modeling · proof | No-three-in-line paper, HiMCM |
-| <img src="assets/icons/ai.svg" width="18" height="18" alt="" align="top">&nbsp; **Applied AI** | LLM integration (Anthropic SDK, OpenAI-compatible and local providers) · AI evaluation harness · computer vision (EfficientNet-B0) · face alignment and expression classification | TrueDraft, ScentSense, Generation AI |
+| <img src="assets/icons/ai.svg" width="18" height="18" alt="" align="top">&nbsp; **Applied AI** | LLM integration (Anthropic SDK, OpenAI-compatible and local providers) · AI evaluation harness · computer vision (EfficientNet-B0) · face alignment and expression classification | TrueDraft, CollegeAtlas, ScentSense, Generation AI |
 | <img src="assets/icons/hardware.svg" width="18" height="18" alt="" align="top">&nbsp; **Hardware & robotics** | Raspberry Pi · camera and scent-channel integration · Onshape CAD · machining · 3D-printed enclosures | ScentSense, IronPulse FRC 6941 |
-| <img src="assets/icons/tools.svg" width="18" height="18" alt="" align="top">&nbsp; **Quality & tooling** | Git · GitHub Actions · Vitest · Playwright · axe-core accessibility checks · ESLint · Node.js | TrueDraft, Vocab Adventure, this profile |
+| <img src="assets/icons/tools.svg" width="18" height="18" alt="" align="top">&nbsp; **Quality & tooling** | Git · GitHub Actions · Vitest · Playwright · axe-core accessibility checks · ESLint · Node.js | TrueDraft, CollegeAtlas, Vocab Adventure, this profile |
 
-<br>
+</details>
 
 ## Activity
+
+<details>
+<summary><b>Public development activity and language mix</b></summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg">
@@ -160,7 +167,7 @@ No framework and no build step. It has a command palette (<kbd>/</kbd> or <kbd>�
 <sub>**115** contributions in the last year · longest streak **5** days · recently pushed: [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · updated 2026-12-28 from GitHub's API</sub>
 <!-- activity:end -->
 
-<br>
+</details>
 
 <details>
 <summary><b>Beyond the terminal</b>: leadership, writing, media</summary>
