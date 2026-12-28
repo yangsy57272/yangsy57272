@@ -4,7 +4,8 @@
 //   node scripts/render_project_cards.mjs
 //
 // Needs Playwright with Chromium (npm i -D playwright && npx playwright install chromium).
-// Captures each live page, frames it in the profile's design system, and writes
+// Captures public deployed pages or project-owned UI screenshots, frames them in
+// the profile's design system, and writes
 // assets/projects/<slug>-{light,dark}.jpg. Re-run after a product's UI changes.
 // Only public, deployed pages are captured; the website crop deliberately stops
 // before the hero photograph so no other people appear in the card.
@@ -37,15 +38,18 @@ const THEMES = {
 
 // width/height are the card's CSS size; rendered at 2x for sharp text.
 const PROJECTS = [
-  { slug: 'truedraft', index: '01', kind: 'PRODUCT', title: 'TrueDraft', status: 'LIVE DEMO · MIT',
-    url: 'https://yangsy57272.github.io/TrueDraft/demo.html',
-    viewport: { width: 1280, height: 760 }, clip: null, width: 830, height: 420 },
-  { slug: 'vocab-adventure', index: '02', kind: 'LEARNING TOOL', title: 'Vocab Adventure', status: 'LIVE',
+  { slug: 'truedraft', index: '01', kind: 'WRITING STUDIO', title: 'TrueDraft', status: 'OPEN SOURCE',
+    imageUrl: 'https://yangsy57272.github.io/TrueDraft/writing-workspace.jpg',
+    accent: { light: '#1C684F', dark: '#82C6AC' }, width: 410, height: 310 },
+  { slug: 'collegeatlas', index: '02', kind: 'APPLICATION PLANNER', title: 'CollegeAtlas', status: 'OPEN SOURCE',
+    imageUrl: 'https://yangsy57272.github.io/CollegeAtlas/discovery/action-centre.jpg',
+    accent: { light: '#2C5288', dark: '#9BBCEA' }, width: 410, height: 310 },
+  { slug: 'vocab-adventure', index: '03', kind: 'LEARNING TOOL', title: 'Vocab Adventure', status: 'LIVE',
     url: 'https://yangsy57272.github.io/vocab-adventure/',
-    viewport: { width: 1180, height: 820 }, clip: null, width: 410, height: 330 },
-  { slug: 'personal-website', index: '03', kind: 'PORTFOLIO', title: 'Personal Website', status: 'LIVE',
+    viewport: { width: 1180, height: 820 }, clip: null, width: 410, height: 310 },
+  { slug: 'personal-website', index: '04', kind: 'PORTFOLIO', title: 'Personal Website', status: 'LIVE',
     url: 'https://yangsy57272.github.io/',
-    viewport: { width: 1440, height: 900 }, clip: { x: 0, y: 60, width: 860, height: 720 }, width: 410, height: 330 },
+    viewport: { width: 1440, height: 900 }, clip: { x: 250, y: 120, width: 700, height: 600 }, width: 410, height: 310 },
 ];
 
 function fontFace(family, file, weight) {
@@ -64,9 +68,9 @@ html,body{background:${t.page}} /* GitHub page colour: JPEG corners */
 .card{width:${p.width}px;height:${p.height}px;border-radius:14px;background:${t.surface};
   border:1px solid ${t.border};padding:${wide ? '26px 30px 0' : '20px 22px 0'};overflow:hidden;
   display:flex;flex-direction:column;position:relative;
-  background-image:radial-gradient(${t.faint} 1px,transparent 1.2px);background-size:16px 16px}
+  background-image:radial-gradient(${t.faint} 1px,transparent 1.2px);background-size:16px 16px;border-top:3px solid ${t.accent}}
 .meta{display:flex;justify-content:space-between;align-items:center;
-  font:400 ${wide ? 11 : 10}px/1 'WY Mono',ui-monospace,monospace;letter-spacing:.14em;color:${t.muted}}
+  font:400 ${wide ? 11 : 10}px/1 'WY Mono',ui-monospace,monospace;letter-spacing:.08em;color:${t.muted}}
 .meta b{font-weight:400;color:${t.accent}}
 .pill{border:1px solid ${t.border};border-radius:99px;padding:5px 9px;background:${t.surface}}
 .pill::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;
@@ -84,21 +88,29 @@ h1{font:600 ${wide ? 38 : 26}px/1.1 'WY Display',Inter,system-ui,sans-serif;lett
 <img class="shot" src="${pathToFileURL(shot)}" alt=""></div></div>`;
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE } : {});
 await rm(work, { recursive: true, force: true });
 await mkdir(work, { recursive: true });
 await mkdir(out, { recursive: true });
 
 for (const p of PROJECTS) {
-  const page = await browser.newPage({ viewport: p.viewport, deviceScaleFactor: 2,
-                                       reducedMotion: 'reduce', colorScheme: 'light' });
-  await page.goto(p.url, { waitUntil: 'networkidle', timeout: 60_000 });
-  await page.waitForTimeout(2500);
-  const shot = path.join(work, `${p.slug}.png`);
-  await page.screenshot({ path: shot, clip: p.clip ?? undefined });
-  await page.close();
+  const shot = path.join(work, `${p.slug}.${p.imageUrl ? 'jpg' : 'png'}`);
+  if (p.imageUrl) {
+    const response = await fetch(p.imageUrl);
+    if (!response.ok || !response.headers.get('content-type')?.startsWith('image/')) {
+      throw new Error(`Cannot retrieve the public UI screenshot for ${p.title}`);
+    }
+    await writeFile(shot, Buffer.from(await response.arrayBuffer()));
+  } else {
+    const page = await browser.newPage({ viewport: p.viewport, deviceScaleFactor: 2,
+                                         reducedMotion: 'reduce', colorScheme: 'light' });
+    await page.goto(p.url, { waitUntil: 'networkidle', timeout: 60_000 });
+    await page.screenshot({ path: shot, clip: p.clip ?? undefined });
+    await page.close();
+  }
 
-  for (const [name, t] of Object.entries(THEMES)) {
+  for (const [name, baseTheme] of Object.entries(THEMES)) {
+    const t = { ...baseTheme, accent: p.accent?.[name] ?? baseTheme.accent };
     const html = path.join(work, `${p.slug}-${name}.html`);
     await writeFile(html, cardHtml(p, t, shot));
     const card = await browser.newPage({ viewport: { width: p.width, height: p.height }, deviceScaleFactor: 2 });
