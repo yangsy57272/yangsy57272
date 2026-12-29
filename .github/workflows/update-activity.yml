@@ -1,5 +1,5 @@
-# Refreshes the activity panel (assets/generated/activity-*.svg) and the text
-# summary between the activity markers in README.md, from GitHub's API.
+# Refreshes the activity panel (assets/generated/activity-*.svg), README activity
+# summary, and latest project release links from GitHub's API.
 #
 # - No third-party actions beyond actions/checkout, pinned to a full commit SHA.
 # - No dependencies: the script uses Python's standard library on the runner.

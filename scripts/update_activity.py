@@ -4,8 +4,8 @@
 Writes
   assets/generated/activity-light.svg
   assets/generated/activity-dark.svg
-and rewrites the text between <!-- activity:start --> and <!-- activity:end -->
-in README.md, so the numbers stay readable even when images are not.
+and rewrites the activity summary and latest-release list in README.md,
+so the data stays readable even when images are not.
 
 Every number comes from one GraphQL request for the account's public data:
 the contribution calendar GitHub shows on the profile, and the language byte
@@ -57,6 +57,7 @@ query($login: String!) {
                  orderBy: {field: PUSHED_AT, direction: DESC}) {
       nodes {
         name url pushedAt isArchived
+        latestRelease { tagName url publishedAt }
         languages(first: 20, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
         }
@@ -222,10 +223,30 @@ def summary_markdown(data: dict, repos: list[dict], updated: str) -> str:
             f"from GitHub's API</sub>")
 
 
-def replace_block(readme: str, content: str) -> str:
-    pattern = re.compile(r"(<!-- activity:start -->)(.*?)(<!-- activity:end -->)", re.S)
+def release_markdown(user: dict) -> str:
+    """List the newest published release from each public project."""
+    repos = [
+        repo for repo in user["repositories"]["nodes"]
+        if repo["name"] not in SKIP_REPOS and not repo["isArchived"] and repo.get("latestRelease")
+    ]
+    repos.sort(key=lambda repo: repo["latestRelease"]["publishedAt"], reverse=True)
+    if not repos:
+        return "No public project releases yet."
+    rows = ["| Project | Latest release | Published |", "| :-- | :-- | :-- |"]
+    for repo in repos:
+        release = repo["latestRelease"]
+        tag = release["tagName"].replace("|", r"\|").replace("[", r"\[").replace("]", r"\]")
+        date = release["publishedAt"][:10]
+        rows.append(f"| [{repo['name']}]({repo['url']}) | [{tag}]({release['url']}) | {date} |")
+    rows.append("\n<sub>Updated daily from GitHub's public release data.</sub>")
+    return "\n".join(rows)
+
+
+def replace_block(readme: str, content: str, block: str = "activity") -> str:
+    marker = re.escape(block)
+    pattern = re.compile(rf"(<!-- {marker}:start -->)(.*?)(<!-- {marker}:end -->)", re.S)
     if not pattern.search(readme):
-        raise RuntimeError("README.md has no activity markers")
+        raise RuntimeError(f"README.md has no {block} markers")
     return pattern.sub(lambda m: f"{m.group(1)}\n{content}\n{m.group(3)}", readme)
 
 
@@ -254,6 +275,7 @@ def main() -> int:
     rendered = {name: render(t, data, today) for name, t in THEMES.items()}
     readme = replace_block(README.read_text(encoding="utf-8"),
                            summary_markdown(data, recent_repos(user), today))
+    readme = replace_block(readme, release_markdown(user), "releases")
     for name, svg in rendered.items():
         (OUT / f"activity-{name}.svg").write_text(svg, encoding="utf-8")
     README.write_text(readme, encoding="utf-8")

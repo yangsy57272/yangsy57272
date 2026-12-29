@@ -241,51 +241,33 @@ def build_avatar() -> str:
 
 # ---------------------------------------------------------------- banner
 def build_banner(t: dict, f: dict[str, Face]) -> str:
-    W, H = 1200, 440
-    x0, px, py, yb = 790, 56, 62, 278          # 3 x 7 lattice, row y=0 at yb
-    box = (x0 - 44, yb - 2 * py - 52, W - 24, yb + 52)
+    W, H = 1200, 320
+    x0, px, py, yb = 827, 46, 44, 214
+    box = (789, 84, 1154, 250)
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-        f'role="img" aria-labelledby="t d">'
-        '<title id="t">Wendy Yang — Developer, Researcher, Builder</title>'
-        '<desc id="d">I build at the intersection of computation, mathematics, and human '
-        'experience. A WY monogram drawn on a three-row lattice sits beside six points placed '
-        'so that no three lie on a line.</desc>',
-        '<defs>'
-        '<pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">'
-        f'<circle cx="12" cy="12" r="1" fill="{t["faint"]}"/></pattern>'
-        '<linearGradient id="fade" x1="0" x2="1"><stop offset="0.3" stop-color="#fff" stop-opacity="0"/>'
-        '<stop offset="1" stop-color="#fff" stop-opacity="1"/></linearGradient>'
-        f'<mask id="m"><rect width="{W}" height="{H}" fill="url(#fade)"/></mask>'
-        f'<clipPath id="c"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="19"/></clipPath>'
-        + fade_mask("lf", box, 0.04, 0.5) +
-        '</defs>',
-        f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="20" fill="{t["surface"]}" '
-        f'stroke="{t["border"]}"/>',
-        f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="url(#g)" mask="url(#m)"/></g>',
-        monogram_paths(66, 54, 11, 13, t["ink"], 3, node_r=3.4, period=t["accent"]),
-        f["mono"].text("yangsy57272.github.io", 13, W - 64, 79, t["muted"], 0.4, "end"),
-        f["display"].text("Wendy Yang", 80, 60, 214, t["ink"], -2.6),
-    ]
-    x = 64
-    for i, word in enumerate(["DEVELOPER", "RESEARCHER", "BUILDER"]):
-        if i:
-            parts.append(f["mono_md"].text("/", 16, x + 14, 258, t["accent"]))
-            x += 40
-        parts.append(f["mono_md"].text(word, 16, x, 258, t["text"], 2.4))
-        x += len(word) * (16 * 0.6 + 2.4) - 2.4
-    parts += [
-        f["serif_it"].text("I build at the intersection of computation,", 30, 64, 326, t["text"]),
-        f["serif_it"].text("mathematics, and human experience.", 30, 64, 364, t["text"]),
-        lattice(7, x0, yb, px, py, UNIVERSAL, t, line_box=box, fade="lf", line_opacity=0.32),
-    ]
-    for r, lab in enumerate("ABC"):
-        parts.append(f["mono"].text(lab, 13, x0 - 42, yb - r * py + 4.5, t["muted"]))
-    parts += [
-        f["mono"].text("(A + C) ∩ 2B = ∅", 14, x0 - 42, 364, t["muted"]),
-        f["mono"].text("f(3, n) = min(2n, 6)", 14, W - 64, 364, t["muted"], 0, "end"),
+        'role="img" aria-labelledby="t d">'
+        '<title id="t">Wendy Yang — software engineering and computational mathematics</title>'
+        '<desc id="d">Building useful tools and exploring ideas through code. The six highlighted '
+        'points on the lattice form a construction from Wendy’s combinatorics paper.</desc>',
+        '<defs>' + fade_mask("lf", box, 0.05, 0.55) + '</defs>',
+        f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="20" '
+        f'fill="{t["surface"]}" stroke="{t["border"]}"/>',
+        f'<rect x="760" y="18" width="422" height="284" rx="14" fill="{t["accent"]}" fill-opacity="0.065"/>',
+        f'<path d="M760 36V284" stroke="{t["border"]}"/>',
+        monogram_paths(48, 38, 10, 12, t["ink"], 2.6, node_r=3, period=t["accent"]),
+        f["mono_md"].text("OPEN-SOURCE DEVELOPER", 15, 134, 57, t["accent"], 1.3),
+        f["display"].text("Wendy Yang", 88, 43, 149, t["ink"], -2.8),
+        f["sans"].text("Software engineering & computational mathematics", 25, 49, 197, t["text"], -0.35),
+        f["serif_it"].text("Building useful tools and exploring ideas through code.", 28, 49, 251, t["text"]),
+        f["mono"].text("NO THREE IN A LINE", 13, 790, 53, t["accent"], 1.2),
+        lattice(7, x0, yb, px, py, UNIVERSAL, t, dot=2.8, pt=6.2,
+                line_box=box, fade="lf", line_opacity=0.42),
+        f["mono"].text("f(3, n) = min(2n, 6)", 14, 790, 280, t["muted"]),
         "</svg>\n",
     ]
+    for r, label in enumerate("ABC"):
+        parts.insert(-1, f["mono"].text(label, 12, 796, yb - r * py + 4, t["muted"]))
     return "".join(parts)
 
 

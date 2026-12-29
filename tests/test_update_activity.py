@@ -63,6 +63,27 @@ class RenderTests(unittest.TestCase):
             xml.dom.minidom.parseString(ua.render(theme, data, "2026-01-01"))
             xml.dom.minidom.parseString(ua.render(theme, None, "2026-01-01"))
 
+    def test_release_table_uses_published_releases(self):
+        user = synthetic_user([0])
+        app, profile, site = user["repositories"]["nodes"]
+        app["latestRelease"] = {"tagName": "v1.2", "url": "https://example.invalid/app/v1.2",
+                                "publishedAt": "2026-01-02T14:00:00Z"}
+        profile["latestRelease"] = {"tagName": "v99", "url": "https://example.invalid/profile",
+                                    "publishedAt": "2026-01-03T00:00:00Z"}
+        site["latestRelease"] = None
+        table = ua.release_markdown(user)
+        self.assertIn("[v1.2](https://example.invalid/app/v1.2) | 2026-01-02", table)
+        self.assertNotIn("v99", table)
+        self.assertNotIn("site", table)
+        app["latestRelease"] = None
+        self.assertEqual(ua.release_markdown(user), "No public project releases yet.")
+
+    def test_release_block_preserves_activity(self):
+        readme = "<!-- releases:start -->old<!-- releases:end -->\n<!-- activity:start -->keep<!-- activity:end -->"
+        result = ua.replace_block(readme, "new", "releases")
+        self.assertIn("<!-- releases:start -->\nnew\n<!-- releases:end -->", result)
+        self.assertIn("<!-- activity:start -->keep<!-- activity:end -->", result)
+
     def test_readme_block_replacement(self):
         text = "a\n<!-- activity:start -->\nold\n<!-- activity:end -->\nb"
         self.assertEqual(ua.replace_block(text, "new"),

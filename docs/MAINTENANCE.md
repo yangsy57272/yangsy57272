@@ -15,7 +15,7 @@ scripts/
   build_brand.py                  static SVG assets (local, needs fonts)
   build_figures.py                explanatory figures, sharing build_brand.py's fonts and tokens
   render_project_cards.mjs        project cards from public UI images and deployed pages (local, needs Playwright)
-  update_activity.py              activity panel + README summary (CI, standard library only)
+  update_activity.py              activity panel, README summary, release list (CI, standard library only)
   verify_no_three_in_line.py      re-derives every number in the signature figure
 tests/test_update_activity.py     unit tests for the activity script (synthetic data)
 .github/workflows/update-activity.yml
@@ -29,10 +29,10 @@ script or workflow changes on `main`. It:
 
 1. runs the unit tests;
 2. makes one GraphQL request for the public contribution calendar and the language
-   byte counts of the account’s public, non-fork repositories (the profile repository is
+   byte counts and latest published release of the account’s public, non-fork repositories (the profile repository is
    excluded);
-3. writes `assets/generated/activity-*.svg` and the text between
-   `<!-- activity:start -->` and `<!-- activity:end -->` in the README;
+3. writes `assets/generated/activity-*.svg`, the activity summary, and the latest
+   releases table between their respective markers in the README;
 4. commits only if something changed, as `github-actions[bot]`.
 
 **Security.** Top-level `permissions: {}`. The single job gets `contents: write` and
@@ -85,9 +85,9 @@ update [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md).
 ## Updating content
 
 - **A new project:** add an entry to `PROJECTS` in `render_project_cards.mjs`, render it,
-  then add a block under *Selected work* with a verified one-line value proposition,
+  then add a card under *Featured projects* with a verified one-line value proposition,
   technologies taken from the repository’s manifest, and live and repository links.
 - **A new paper or result:** add a row to the research table only once the paper or
   page is public, and link to it.
-- **A new TrueDraft release:** update the status line under TrueDraft in the README and
-  the profile status.
+- **A new release:** the daily workflow refreshes the linked release table automatically.
+  Update a product screenshot when its interface changes.

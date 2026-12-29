@@ -1,98 +1,120 @@
 <a href="https://yangsy57272.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner/hero-dark.svg">
-    <img src="assets/banner/hero-light.svg" width="100%" alt="Wendy Yang — Developer, Researcher, Builder. I build at the intersection of computation, mathematics, and human experience.">
+    <img src="assets/banner/hero-light.svg" width="100%" alt="Wendy Yang — software engineering and computational mathematics. Building useful tools and exploring ideas through code.">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://yangsy57272.github.io/"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
+  <a href="https://yangsy57272.github.io/"><b>Personal website ↗</b></a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#research--experiments">Research</a> &nbsp;·&nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
-  <a href="https://yangsy57272.github.io/assets/No-Three-In-Line.pdf">Latest paper</a>
+  <a href="#technical-skills">Skills</a> &nbsp;·&nbsp;
+  <a href="#beyond-code">About my life</a> &nbsp;·&nbsp;
+  <a href="https://yangsy57272.github.io/#contact"><b>Contact ↗</b></a>
 </p>
 
-I’m Wendy (Shiyi Yang), an IB Diploma student in Shanghai. I like problems that change shape once you find the right representation. I build open-source tools for students, explore mathematics through code, and work on robotics and applied AI.
+## About me
 
-A pile of college deadlines and essay drafts led to two independent products: **TrueDraft** for writing and **CollegeAtlas** for application planning. Both are free, bilingual desktop apps with public learning tools and source code.
+I’m **Shiyi (Wendy) Yang**, an IB Diploma student in Shanghai (Class of 2027), independent open-source developer and computational mathematics researcher. I like finding a useful representation for a difficult problem and turning that understanding into something people can use.
 
-## Selected work
+I build software from idea and design through implementation, testing and release. My own college application process inspired TrueDraft and CollegeAtlas, while Paperwash helps people create focused digital workspaces. My research spans combinatorics, mathematical modeling, computer vision and robotics. Away from the keyboard, I lead teams, write, debate, take photographs and compose songs.
 
-### [Paperwash](https://github.com/yangsy57272/Paperwash) · macOS focus studio
+**I’m interested in internships, student research and open-source collaboration in software engineering, applied AI and computational research.** [Get in touch ↗](https://yangsy57272.github.io/#contact)
 
-A native, monochrome workspace utility combining paper-like display profiles, Screen Time-style app restriction shields, timed focus, website rules, adaptive appearance, and local usage insights. Each workspace saves a task-specific configuration, with quick switching from the menu bar and a Chrome companion for website rules.
+<sub><b>Selected highlights</b> · <a href="#featured-projects">Four open-source apps</a> · <a href="https://yangsy57272.github.io/assets/No-Three-In-Line.pdf">Sole-author combinatorics paper</a> · <a href="https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf">HiMCM 2025 finalist (49 of 1,091 teams)</a></sub>
 
-<p><a href="https://github.com/yangsy57272/Paperwash"><img src="assets/projects/paperwash-studio.jpg" width="100%" alt="Paperwash monochrome workspace studio with a paper preview, display controls and Study, Writing, Coding, Night and Creative profiles"></a></p>
+## Featured projects
 
-[Source code](https://github.com/yangsy57272/Paperwash) · [Download for macOS](https://github.com/yangsy57272/Paperwash/releases/latest)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://yangsy57272.github.io/TrueDraft/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/truedraft-studio-dark.jpg"><img src="assets/projects/truedraft-studio-light.jpg" width="100%" alt="TrueDraft writing dashboard"></picture></a>
+      <h3><a href="https://github.com/yangsy57272/TrueDraft">TrueDraft</a></h3>
+      <p>Bilingual college essay studio with private drafts, school prompts, guided exercises and optional AI coaching.</p>
+      <p><sub>TypeScript · Next.js · SQLite</sub></p>
+      <p><a href="https://yangsy57272.github.io/TrueDraft/writing.html"><b>Try writing lab ↗</b></a> · <a href="https://github.com/yangsy57272/TrueDraft/releases/latest">Download</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yangsy57272.github.io/CollegeAtlas/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/collegeatlas-dark.jpg"><img src="assets/projects/collegeatlas-light.jpg" width="100%" alt="CollegeAtlas application planning dashboard"></picture></a>
+      <h3><a href="https://github.com/yangsy57272/CollegeAtlas">CollegeAtlas</a></h3>
+      <p>Application planner with source-linked university research, major exploration, deadlines, budgets and daily tasks.</p>
+      <p><sub>TypeScript · Next.js · SQLite</sub></p>
+      <p><a href="https://yangsy57272.github.io/CollegeAtlas/demo.html"><b>Try interactive demo ↗</b></a> · <a href="https://github.com/yangsy57272/CollegeAtlas/releases/latest">Download</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/yangsy57272/Paperwash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/paperwash-workspace-dark.jpg"><img src="assets/projects/paperwash-workspace-light.jpg" width="100%" alt="Paperwash native macOS workspace and display studio"></picture></a>
+      <h3><a href="https://github.com/yangsy57272/Paperwash">Paperwash</a></h3>
+      <p>Native macOS display and focus studio with task-specific workspaces, app rules and website restrictions.</p>
+      <p><sub>Objective-C · AppKit · Core Graphics</sub></p>
+      <p><a href="https://github.com/yangsy57272/Paperwash/releases/latest"><b>Download for Mac ↗</b></a> · <a href="https://github.com/yangsy57272/Paperwash#development">Docs</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yangsy57272.github.io/vocab-adventure/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/vocab-adventure-dashboard-dark.jpg"><img src="assets/projects/vocab-adventure-dashboard-light.jpg" width="100%" alt="Vocab Adventure study dashboard"></picture></a>
+      <h3><a href="https://github.com/yangsy57272/vocab-adventure">Vocab Adventure</a></h3>
+      <p>Local vocabulary trainer with flashcards, spaced review, quizzes and custom word lists.</p>
+      <p><sub>JavaScript · HTML · CSS</sub></p>
+      <p><a href="https://yangsy57272.github.io/vocab-adventure/"><b>Open app ↗</b></a></p>
+    </td>
+  </tr>
+</table>
 
-<sub>Objective-C · AppKit · Core Graphics · Chrome Manifest V3 · MIT · Apple silicon + Intel</sub>
+<details>
+<summary><b>Engineering notes and product decisions</b></summary>
 
-<p>
-  <a href="https://yangsy57272.github.io/TrueDraft/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/truedraft-studio-dark.jpg">
-    <img src="assets/projects/truedraft-studio-light.jpg" width="49%" alt="TrueDraft writing workspace with fictional personal statement and supplemental essay drafts, material counts and writing tools">
-  </picture></a>
-  <a href="https://yangsy57272.github.io/CollegeAtlas/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/collegeatlas-dark.jpg">
-    <img src="assets/projects/collegeatlas-light.jpg" width="49%" alt="CollegeAtlas application action centre with a fictional school list, missing-deadline notice and timed daily tasks">
-  </picture></a>
-</p>
+- **TrueDraft:** Writing exercises, a school-specific prompt library, private drafts and optional AI feedback are organized around the student's own writing process. Explore the [school prompt library](https://yangsy57272.github.io/TrueDraft/supplements.html) or [product website](https://yangsy57272.github.io/TrueDraft/).
+- **CollegeAtlas:** The action centre surfaces missing requirements and turns application deadlines into prioritized daily tasks. Source-linked research helps students make informed choices. [Product website](https://yangsy57272.github.io/CollegeAtlas/).
+- **Paperwash:** Each workspace stores its display preferences and focus rules, with a quick menu-bar switch, optional monitoring, and a locally connected Chrome companion. [Technical documentation](https://github.com/yangsy57272/Paperwash#development).
+- **Vocab Adventure:** The study experience runs locally in the browser without an account, combining active recall and spaced practice in a single workflow.
 
-### [TrueDraft](https://github.com/yangsy57272/TrueDraft) · Writing studio
+TrueDraft and CollegeAtlas are cross-platform desktop apps for macOS, Windows and Linux. Both are tested with Vitest and Playwright and support English and Simplified Chinese.
 
-Free personal statement and supplemental essay workspace. Students can explore school-specific prompts, practice with guided worksheets, study original annotated model essays, and organize private drafts and references. Optional AI coaching supports student-owned writing.
+</details>
 
-[Product website](https://yangsy57272.github.io/TrueDraft/) · [Writing lab](https://yangsy57272.github.io/TrueDraft/writing.html) · [School prompt library](https://yangsy57272.github.io/TrueDraft/supplements.html) · [Download](https://github.com/yangsy57272/TrueDraft/releases/latest)
+### Latest releases
 
-### [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · Application planner
+<!-- releases:start -->
+| Project | Latest release | Published |
+| :-- | :-- | :-- |
+| [Paperwash](https://github.com/yangsy57272/Paperwash) | [v0.7.0](https://github.com/yangsy57272/Paperwash/releases/tag/v0.7.0) | 2026-12-29 |
+| [TrueDraft](https://github.com/yangsy57272/TrueDraft) | [essays-v0.4.3](https://github.com/yangsy57272/TrueDraft/releases/tag/essays-v0.4.3) | 2026-12-28 |
+| [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) | [v0.3.4](https://github.com/yangsy57272/CollegeAtlas/releases/tag/v0.3.4) | 2026-12-28 |
 
-Source-linked university research, major exploration, college lists, deadline tracking, budgets and daily action plans for six application systems. The action centre surfaces missing requirements and helps students prioritize their time.
-
-[Product website](https://yangsy57272.github.io/CollegeAtlas/) · [Interactive demo](https://yangsy57272.github.io/CollegeAtlas/demo.html) · [Download](https://github.com/yangsy57272/CollegeAtlas/releases/latest)
-
-<sub>Both products: TypeScript · Next.js · React · SQLite · Playwright · GitHub Actions · MIT · English + Simplified Chinese · macOS, Windows and Linux</sub>
-
-<p>
-  <a href="https://yangsy57272.github.io/vocab-adventure/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/vocab-adventure-dashboard-dark.jpg">
-    <img src="assets/projects/vocab-adventure-dashboard-light.jpg" width="49%" alt="Vocab Adventure dashboard with a daily goal, known-word ring and reviews due">
-  </picture></a>
-  <a href="https://yangsy57272.github.io/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/personal-website-home-dark.jpg">
-    <img src="assets/projects/personal-website-home-light.jpg" width="49%" alt="Personal website introducing Wendy with editorial typography">
-  </picture></a>
-</p>
-
-### [Vocab Adventure](https://github.com/yangsy57272/vocab-adventure)
-
-A browser-based vocabulary trainer with flashcards, spaced review, quizzes, custom word lists and a study dashboard. It works locally without an account. [Open the app](https://yangsy57272.github.io/vocab-adventure/).
-
-### [Personal website](https://github.com/yangsy57272/yangsy57272.github.io)
-
-A hand-built portfolio for my projects, papers, photography and songs, with a searchable command palette and keyboard-accessible galleries. [Visit the website](https://yangsy57272.github.io/).
+<sub>Updated daily from GitHub's public release data.</sub>
+<!-- releases:end -->
 
 ## Research & experiments
 
-### No-three-in-a-line on 3 × *n* grids
+### No three in a line on 3 × *n* grids
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signature/no-three-in-line-dark.svg">
-  <img src="assets/signature/no-three-in-line-light.svg" width="100%" alt="Six points on a three-row grid, at columns {1,2}, {0,2} and {0,1}. All fifteen lines through pairs of points are drawn and none passes through a third point. Below, the four symmetric images of one configuration, and the number of configurations up to symmetry rising from 1 at n = 3 to 1,397,685 at n = 20.">
-</picture>
+My independent combinatorics paper proves that the maximum number of points on a three-row grid with no three collinear is **min(2*n*, 6)**. I also implemented a Python enumeration and symmetry-reduction procedure, counting all extremal configurations through 20 columns.
 
-<sub>**Six-point construction.** From my paper on the no-three-in-line problem. On a grid with three rows, three points are collinear exactly when their column indices form an arithmetic progression, so checking a configuration comes down to one test: <code>(A + C) ∩ 2B = ∅</code>. The same six points work for every width <i>n</i> ≥ 3, which proves <i>f</i>(3, <i>n</i>) = min(2<i>n</i>, 6). Every number in the figure is recomputed by [`verify_no_three_in_line.py`](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py).</sub>
+<a href="https://yangsy57272.github.io/assets/No-Three-In-Line.pdf">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/signature/no-three-in-line-dark.svg">
+    <img src="assets/signature/no-three-in-line-light.svg" width="100%" alt="Six-point construction, four symmetric images and the number of extremal configurations up to 1,397,685 at n = 20.">
+  </picture>
+</a>
 
+[**Read the paper ↗**](https://yangsy57272.github.io/assets/No-Three-In-Line.pdf) · [Reproduce the computational verification](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py)
 
-[Read the paper](https://yangsy57272.github.io/assets/No-Three-In-Line.pdf) · [Reproduce the computational verification](https://github.com/yangsy57272/yangsy57272/blob/main/scripts/verify_no_three_in_line.py)
+<details>
+<summary><b>Try a short mathematical challenge</b> — why can a three-row grid never contain seven points with no three collinear?</summary>
 
-**Selected projects**
+Each of the three horizontal rows can contain at most two points. With seven points, the pigeonhole principle guarantees that at least one row contains three, which are collinear. The harder part is showing that six can always be placed for every width *n* ≥ 3. The construction in the figure does exactly that. Preventing collinear triples across different rows becomes the arithmetic condition <code>(A + C) ∩ 2B = ∅</code>. This also gives an efficient way to verify candidate configurations in code.
 
-- **HiMCM 2025 — building evacuation and search.** Team captain and modeler; finalist, 49 of 1,091 teams. [Team paper](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf)
-- **HiMCM 2024 — computing's environmental footprint.** Team captain; modeled carbon and water use across the hardware lifecycle. [Team paper](https://yangsy57272.github.io/assets/HiMCM-2024-Paper.pdf)
-- **ScentSense — computer vision and physical computing.** Project lead and software developer. Built an expression-classification pipeline and scent-channel prototype with Python, EfficientNet-B0 and Raspberry Pi. [Project details](https://yangsy57272.github.io/#research)
-- **IronPulse Robotics · FRC 6941.** Build team and scouting lead, with CAD, machining and programming. [Robotics portfolio](https://yangsy57272.github.io/activity-film.html#ironpulse)
+</details>
+
+### Other research and engineering
+
+| Project | My contribution | Evidence |
+| :-- | :-- | :-- |
+| **HiMCM 2025** — building evacuation and search | Team captain and modeler. Agent-based simulation of responder search with smoke and hazards. **Finalist, 49 of 1,091 teams.** | [Paper ↗](https://yangsy57272.github.io/assets/HiMCM-2025-Paper.pdf) |
+| **HiMCM 2024** — computing's environmental footprint | Team captain. Modeled carbon and water use across the hardware lifecycle. | [Paper ↗](https://yangsy57272.github.io/assets/HiMCM-2024-Paper.pdf) |
+| **ScentSense** — computer vision and physical computing | Project lead and software developer. Python, EfficientNet-B0, Raspberry Pi and a multi-channel scent prototype. | [Project ↗](https://yangsy57272.github.io/#research) |
+| **IronPulse Robotics · FRC 6941** | Build team and scouting lead. CAD, machining, programming and competition scouting. | [Robotics ↗](https://yangsy57272.github.io/activity-film.html#ironpulse) |
 
 <details>
 <summary><b>More research, methods and diagrams</b></summary>
@@ -141,11 +163,15 @@ A hand-built portfolio for my projects, papers, photography and songs, with a se
 
 </details>
 
-## Toolkit
+## Technical skills
 
-**Software** — TypeScript, Python, JavaScript, Objective-C, Next.js, React, AppKit, SQLite, GitHub Actions, Vitest and Playwright.
-
-**Research & hardware** — combinatorial enumeration, mathematical modeling, computer vision, CAD, Raspberry Pi and robotics.
+| Area | Tools and methods |
+| :-- | :-- |
+| **Languages** | TypeScript · Python · JavaScript · Objective-C · SQL · HTML/CSS |
+| **Application development** | Next.js · React · Tailwind CSS · AppKit · SQLite · PostgreSQL |
+| **AI & computational research** | LLM integration · computer vision · EfficientNet-B0 · combinatorial enumeration · modeling |
+| **Robotics & hardware** | Raspberry Pi · Onshape CAD · machining · rapid prototyping |
+| **Engineering quality** | Git · GitHub Actions · Vitest · Playwright · ESLint · accessibility testing |
 
 <details>
 <summary><b>Technical stack by discipline</b></summary>
@@ -163,37 +189,62 @@ A hand-built portfolio for my projects, papers, photography and songs, with a se
 
 </details>
 
-## Activity
+## Beyond code
+
+I enjoy the creative and collaborative side of problem solving as much as the technical side. My work in robotics, media, debate and writing has taught me to communicate clearly, listen to teammates and think about the people who will use what we make.
+
+<p>
+  <a href="https://yangsy57272.github.io/photography.html"><img src="assets/istanbul-hagia-sophia.jpg" width="49%" alt="Wendy’s photograph of Hagia Sophia in Istanbul"></a>
+  <a href="https://yangsy57272.github.io/#activities"><img src="assets/tedxsps-legacy.jpg" width="49%" alt="TEDxSPS Legacy event poster"></a>
+</p>
+
+- **IronPulse Robotics:** Head of Publicity, leading a 20+ person media team and running seven photography, filming and editing workshops.
+- **TEDxSPS:** Vice President (2026), working with speakers, vendors, publicity and event production.
+- **PHocus:** Senior Editor and writing workshop facilitator.
 
 <details>
-<summary><b>Public development activity and language mix</b></summary>
+<summary><b>More interests and recognition</b></summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg">
-  <img src="assets/generated/activity-light.svg" width="100%" alt="Contribution calendar for the last twelve months, contribution streaks, and the language mix across my public repositories, generated from GitHub’s API">
-</picture>
+- **Writing:** John Locke Science and Technology Commendation for *Should We Be Polite to ChatGPT?*; New York Times Summer Reading Contest Runner-Up.
+- **Debate:** Team Champion and Outstanding Speaker, 2024 TOC ASIA Spring Dragon Cup Online Tournament.
+- **Greenvolt Spark:** CAD, prototyping and market research for a wave-powered coastal sensor concept. Conrad Challenge China Silver, Energy & Environment.
+- **Photography and songwriting:** Explore the [photo archive](https://yangsy57272.github.io/photography.html) and [songs](https://yangsy57272.github.io/#music).
+
+</details>
+
+### Explore my personal website
+
+<a href="https://yangsy57272.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/personal-website-home-dark.jpg"><img src="assets/projects/personal-website-home-light.jpg" width="49%" align="right" alt="Wendy's personal portfolio"></picture></a>
+
+I built my personal website as an interactive portfolio of projects, research, photography and personal stories. There’s also a playground with a debate timer, math challenges and a camera exposure simulator.
+
+- [Visit the portfolio ↗](https://yangsy57272.github.io/)
+- [Try the interactive playground ↗](https://yangsy57272.github.io/#playground)
+- [Browse my photography ↗](https://yangsy57272.github.io/photography.html)
+- [Website source](https://github.com/yangsy57272/yangsy57272.github.io)
+
+<br clear="all">
+
+## Development activity
+
+<a href="https://github.com/yangsy57272?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/generated/activity-dark.svg">
+    <img src="assets/generated/activity-light.svg" width="100%" alt="GitHub contribution calendar and public repository language distribution, refreshed daily.">
+  </picture>
+</a>
 
 <!-- activity:start -->
-<sub>**137** contributions in the last year · longest streak **5** days · recently pushed: [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · [TrueDraft](https://github.com/yangsy57272/TrueDraft) · updated 2026-12-29 from GitHub's API</sub>
+<sub>**142** contributions in the last year · longest streak **5** days · recently pushed: [Paperwash](https://github.com/yangsy57272/Paperwash) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · updated 2026-12-30 from GitHub's API</sub>
 <!-- activity:end -->
 
-</details>
+[Browse all repositories ↗](https://github.com/yangsy57272?tab=repositories)
 
-<details>
-<summary><b>Beyond the terminal</b>: leadership, writing, media</summary>
-<br>
+## Let's connect
 
-- **IronPulse Robotics, Head of Publicity.** Led a 20+ person media team and ran seven workshops on photography, filming and editing.
-- **TEDxSPS, Vice President (2026).** Reviewed 30+ speaker applications on a three-person panel, coached speakers, and coordinated vendors, publicity, filming and sound.
-- **PHocus, Senior Editor.** Features on technology and world affairs, plus writing workshops for younger writers.
-- **Writing.** John Locke Science and Technology Commendation for *Should We Be Polite to ChatGPT?*; New York Times Summer Reading Contest Runner-Up.
-- **Debate.** Team Champion and Outstanding Speaker, 2024 TOC ASIA Spring Dragon Cup Online Tournament.
-- **Greenvolt Spark.** CAD, prototyping and market research for a wave-powered coastal sensor concept. Conrad Challenge China Silver, Energy & Environment.
-- **Photography and songwriting.** [Photography](https://yangsy57272.github.io/photography.html) · [Songs](https://yangsy57272.github.io/#music)
+If you’re working on thoughtful software, computational research or applied AI, I’d be excited to hear about it.
 
-</details>
-
-<br>
+[**Contact me ↗**](https://yangsy57272.github.io/#contact) · [Personal website](https://yangsy57272.github.io/) · [Research papers](https://yangsy57272.github.io/#research)
 
 <p align="center">
   <picture>

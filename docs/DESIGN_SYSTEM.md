@@ -72,10 +72,10 @@ font files, so it uses system font stacks for its small labels.
 
 | Component | File(s) | Size | Notes |
 | :-- | :-- | :-- | :-- |
-| Hero banner | `assets/banner/hero-{light,dark}.svg` | 1200 × 440 | Name, roles, headline; universal construction on a 3 × 7 lattice with its 15 pair lines fading into a dot field |
+| Hero banner | `assets/banner/hero-{light,dark}.svg` | 1200 × 320 | Name, technical focus, headline, and the six-point construction from the paper in a tinted 3 × 7 lattice panel |
 | Signature figure | `assets/signature/no-three-in-line-{light,dark}.svg` | 1200 × 640 | Fig. 02: construction on 3 × 14, its derivation, the orbit under {id, H, V, HV}, and N(n) on a log scale |
 | Explanatory figures | `assets/figures/<name>-{light,dark}.svg` | 1200 × 420–470 | Historical Fig. 01 (original combined planner); Fig. 03 HiMCM 2025 baseline sweep (redrawn from the paper’s floor plan and section 5.2); Fig. 04 HiMCM 2024 lifecycle; Fig. 05 ScentSense five-frame vote. Anything illustrative is labelled as such inside the figure |
-| Project cards | `assets/projects/<slug>-{light,dark}.jpg` | 410 × 310 at 2× | Public UI screenshot in a light or dark window frame with a product-colour accent. JPEG corners use GitHub’s page colour |
+| Project cards | `assets/projects/<slug>-{light,dark}.jpg` | 410 × 310 at 2× | Public UI screenshot in a light or dark window frame with a product-colour accent; category and title above the screenshot. JPEG corners use GitHub’s page colour |
 | Activity panel | `assets/generated/activity-{light,dark}.svg` | 880 × 330 | Generated daily; heatmap in five accent opacities |
 | Toolkit icons | `assets/icons/*.svg` | 24 × 24, shown at 18 | 1.75 px strokes, round caps, one colour |
 | Monogram | `assets/brand/monogram-{light,dark}.svg`, `avatar.{svg,png}` | — | `avatar.png` is 1024 px, suitable as a GitHub avatar |
@@ -85,9 +85,11 @@ caps label top-left in `accent`, status top-right.
 
 ## Layout of the README
 
-Website link → hero → navigation → introduction (two short paragraphs) → **Selected work** (two current products, two supporting projects) →
-**Research & experiments** (signature figure, selected research links, expandable methods and details) → **Toolkit** (concise stack plus expandable discipline table) → expandable **Activity** → collapsed *Beyond the terminal* →
-monogram sign-off. Analytics comes fourth on purpose: the work leads.
+Professional introduction with verified highlights and contact → **Featured projects**
+(clickable two-column gallery, engineering notes and live releases) → **Research &
+experiments** (paper, interactive disclosure challenge and supporting work) → **Technical
+skills** → **Beyond code** (leadership, personal interests and interactive website) →
+**Development activity** → contact and monogram sign-off.
 
 ## Don’ts
 
