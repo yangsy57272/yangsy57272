@@ -21,7 +21,7 @@ A pile of college deadlines and essay drafts led to two independent products: **
 
 ### [Paperwash](https://github.com/yangsy57272/Paperwash) · macOS focus studio
 
-A native, monochrome workspace utility combining paper-like display profiles, timed focus, app and website rules, adaptive appearance, and local usage insights. Each workspace saves a task-specific configuration, with quick switching from the menu bar and a Chrome companion for website rules.
+A native, monochrome workspace utility combining paper-like display profiles, Screen Time-style app restriction shields, timed focus, website rules, adaptive appearance, and local usage insights. Each workspace saves a task-specific configuration, with quick switching from the menu bar and a Chrome companion for website rules.
 
 <p><a href="https://github.com/yangsy57272/Paperwash"><img src="assets/projects/paperwash-studio.jpg" width="100%" alt="Paperwash monochrome workspace studio with a paper preview, display controls and Study, Writing, Coding, Night and Creative profiles"></a></p>
 
