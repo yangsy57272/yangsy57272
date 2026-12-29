@@ -19,6 +19,16 @@ A pile of college deadlines and essay drafts led to two independent products: **
 
 ## Selected work
 
+### [Paperwash](https://github.com/yangsy57272/Paperwash) · macOS focus studio
+
+A native, monochrome workspace utility combining paper-like display profiles, timed focus, app and website rules, adaptive appearance, and local usage insights. Each workspace saves a task-specific configuration, with quick switching from the menu bar and a Chrome companion for website rules.
+
+<p><a href="https://github.com/yangsy57272/Paperwash"><img src="assets/projects/paperwash-studio.jpg" width="100%" alt="Paperwash monochrome workspace studio with a paper preview, display controls and Study, Writing, Coding, Night and Creative profiles"></a></p>
+
+[Source code](https://github.com/yangsy57272/Paperwash) · [Download for macOS](https://github.com/yangsy57272/Paperwash/releases/latest)
+
+<sub>Objective-C · AppKit · Core Graphics · Chrome Manifest V3 · MIT · Apple silicon + Intel</sub>
+
 <p>
   <a href="https://yangsy57272.github.io/TrueDraft/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/truedraft-studio-dark.jpg">
@@ -133,7 +143,7 @@ A hand-built portfolio for my projects, papers, photography and songs, with a se
 
 ## Toolkit
 
-**Software** — TypeScript, Python, JavaScript, Next.js, React, SQLite, GitHub Actions, Vitest and Playwright.
+**Software** — TypeScript, Python, JavaScript, Objective-C, Next.js, React, AppKit, SQLite, GitHub Actions, Vitest and Playwright.
 
 **Research & hardware** — combinatorial enumeration, mathematical modeling, computer vision, CAD, Raspberry Pi and robotics.
 
@@ -144,7 +154,7 @@ A hand-built portfolio for my projects, papers, photography and songs, with a se
 
 | Discipline | Tools | Where it shows up |
 | :-- | :-- | :-- |
-| <img src="assets/icons/languages.svg" width="18" height="18" alt="" align="top">&nbsp; **Languages** | TypeScript · Python · JavaScript · HTML / CSS · SQL | TrueDraft, CollegeAtlas, research code, Vocab Adventure |
+| <img src="assets/icons/languages.svg" width="18" height="18" alt="" align="top">&nbsp; **Languages** | TypeScript · Python · JavaScript · Objective-C · HTML / CSS · SQL | TrueDraft, CollegeAtlas, Paperwash, research code, Vocab Adventure |
 | <img src="assets/icons/product.svg" width="18" height="18" alt="" align="top">&nbsp; **Product engineering** | Next.js · React · Tailwind CSS · Radix UI · Zod · Drizzle ORM · SQLite · PostgreSQL · Better Auth | TrueDraft, CollegeAtlas |
 | <img src="assets/icons/math.svg" width="18" height="18" alt="" align="top">&nbsp; **Computational mathematics** | Exhaustive enumeration · symmetry reduction · mathematical modeling · proof | No-three-in-line paper, HiMCM |
 | <img src="assets/icons/ai.svg" width="18" height="18" alt="" align="top">&nbsp; **Applied AI** | LLM integration (Anthropic SDK, OpenAI-compatible and local providers) · AI evaluation harness · computer vision (EfficientNet-B0) · face alignment and expression classification | TrueDraft, CollegeAtlas, ScentSense, Generation AI |
