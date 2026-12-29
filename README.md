@@ -164,7 +164,7 @@ A hand-built portfolio for my projects, papers, photography and songs, with a se
 </picture>
 
 <!-- activity:start -->
-<sub>**115** contributions in the last year · longest streak **5** days · recently pushed: [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · [TrueDraft](https://github.com/yangsy57272/TrueDraft) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · updated 2026-12-28 from GitHub's API</sub>
+<sub>**137** contributions in the last year · longest streak **5** days · recently pushed: [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · [TrueDraft](https://github.com/yangsy57272/TrueDraft) · updated 2026-12-29 from GitHub's API</sub>
 <!-- activity:end -->
 
 </details>
