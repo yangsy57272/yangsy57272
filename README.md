@@ -62,12 +62,12 @@ I build software from idea and design through implementation, testing and releas
 </table>
 
 <details>
-<summary><b>Engineering notes and product decisions</b></summary>
+<summary><b>Engineering notes and code tour</b> — implementation, architecture and tests</summary>
 
-- **TrueDraft:** Writing exercises, a school-specific prompt library, private drafts and optional AI feedback are organized around the student's own writing process. Explore the [school prompt library](https://yangsy57272.github.io/TrueDraft/supplements.html) or [product website](https://yangsy57272.github.io/TrueDraft/).
-- **CollegeAtlas:** The action centre surfaces missing requirements and turns application deadlines into prioritized daily tasks. Source-linked research helps students make informed choices. [Product website](https://yangsy57272.github.io/CollegeAtlas/).
-- **Paperwash:** Each workspace stores its display preferences and focus rules, with a quick menu-bar switch, optional monitoring, and a locally connected Chrome companion. [Technical documentation](https://github.com/yangsy57272/Paperwash#development).
-- **Vocab Adventure:** The study experience runs locally in the browser without an account, combining active recall and spaced practice in a single workflow.
+- **TrueDraft:** Writing exercises, a school-specific prompt library, private drafts and optional AI feedback are organized around the student's own writing process. Explore the [school prompt library](https://yangsy57272.github.io/TrueDraft/supplements.html) or [product website](https://yangsy57272.github.io/TrueDraft/). Read the [AI feedback orchestration](https://github.com/yangsy57272/TrueDraft/blob/main/src/server/ai/run.ts) and its [integration tests](https://github.com/yangsy57272/TrueDraft/blob/main/tests/integration/ai-feedback.test.ts).
+- **CollegeAtlas:** The action centre surfaces missing requirements and turns application deadlines into prioritized daily tasks. Source-linked research helps students make informed choices. Explore the [planning logic](https://github.com/yangsy57272/CollegeAtlas/blob/main/src/lib/application-hub.ts) and [end-to-end browser tests](https://github.com/yangsy57272/CollegeAtlas/blob/main/tests/e2e/application-hub.spec.ts). [Product website](https://yangsy57272.github.io/CollegeAtlas/).
+- **Paperwash:** Each workspace stores its display preferences and focus rules, with a quick menu-bar switch, optional monitoring, and a locally connected Chrome companion. Explore the [workspace data model](https://github.com/yangsy57272/Paperwash/blob/main/Sources/WorkspaceData.m), [Chrome extension](https://github.com/yangsy57272/Paperwash/tree/main/BrowserExtension) and [native tests](https://github.com/yangsy57272/Paperwash/blob/main/Tests/StudioTests.m). [Technical documentation](https://github.com/yangsy57272/Paperwash#development).
+- **Vocab Adventure:** The study experience runs locally in the browser without an account, combining active recall and spaced practice in a single workflow. [Dashboard implementation](https://github.com/yangsy57272/vocab-adventure/blob/main/dashboard.js).
 
 TrueDraft and CollegeAtlas are cross-platform desktop apps for macOS, Windows and Linux. Both are tested with Vitest and Playwright and support English and Simplified Chinese.
 
@@ -225,7 +225,7 @@ I built my personal website as an interactive portfolio of projects, research, p
 
 <br clear="all">
 
-## Development activity
+## Public development activity
 
 <a href="https://github.com/yangsy57272?tab=repositories">
   <picture>
