@@ -45,10 +45,10 @@ I build software from idea and design through implementation, testing and releas
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/yangsy57272/Paperwash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/paperwash-workspace-dark.jpg"><img src="assets/projects/paperwash-workspace-light.jpg" width="100%" alt="Paperwash native macOS workspace and display studio"></picture></a>
+      <a href="https://github.com/yangsy57272/Paperwash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/paperwash-workspace-dark.jpg"><img src="assets/projects/paperwash-workspace-light.jpg" width="100%" alt="Paperwash monochrome Desk with launcher, reading library, writer, quiet browser and sketchbook"></picture></a>
       <h3><a href="https://github.com/yangsy57272/Paperwash">Paperwash</a></h3>
-      <p>Native macOS display and focus studio with task-specific workspaces, app rules and website restrictions.</p>
-      <p><sub>Objective-C · AppKit · Core Graphics</sub></p>
+      <p>Native monochrome Mac desk with paper display modes, a PDF/EPUB reading library, Markdown notes, quiet browsing, focus sessions and app and website Screen Time controls.</p>
+      <p><sub>Objective-C · AppKit · PDFKit · WebKit</sub></p>
       <p><a href="https://github.com/yangsy57272/Paperwash/releases/latest"><b>Download for Mac ↗</b></a> · <a href="https://github.com/yangsy57272/Paperwash#development">Docs</a></p>
     </td>
     <td width="50%" valign="top">
@@ -66,7 +66,7 @@ I build software from idea and design through implementation, testing and releas
 
 - **TrueDraft:** Writing exercises, a school-specific prompt library, private drafts and optional AI feedback are organized around the student's own writing process. Explore the [school prompt library](https://yangsy57272.github.io/TrueDraft/supplements.html) or [product website](https://yangsy57272.github.io/TrueDraft/). Read the [AI feedback orchestration](https://github.com/yangsy57272/TrueDraft/blob/main/src/server/ai/run.ts) and its [integration tests](https://github.com/yangsy57272/TrueDraft/blob/main/tests/integration/ai-feedback.test.ts).
 - **CollegeAtlas:** The action centre surfaces missing requirements and turns application deadlines into prioritized daily tasks. Source-linked research helps students make informed choices. Explore the [planning logic](https://github.com/yangsy57272/CollegeAtlas/blob/main/src/lib/application-hub.ts) and [end-to-end browser tests](https://github.com/yangsy57272/CollegeAtlas/blob/main/tests/e2e/application-hub.spec.ts). [Product website](https://yangsy57272.github.io/CollegeAtlas/).
-- **Paperwash:** Each workspace stores its display preferences and focus rules, with a quick menu-bar switch, optional monitoring, and a locally connected Chrome companion. Explore the [workspace data model](https://github.com/yangsy57272/Paperwash/blob/main/Sources/WorkspaceData.m), [Chrome extension](https://github.com/yangsy57272/Paperwash/tree/main/BrowserExtension) and [native tests](https://github.com/yangsy57272/Paperwash/blob/main/Tests/StudioTests.m). [Technical documentation](https://github.com/yangsy57272/Paperwash#development).
+- **Paperwash:** Workspaces combine display preferences and focus rules with a native reader, Markdown notebook, website limits and optional Keychain-backed rule protection. Explore the [workspace data model](https://github.com/yangsy57272/Paperwash/blob/main/Sources/WorkspaceData.m), [Desk tools](https://github.com/yangsy57272/Paperwash/blob/main/Sources/DeskTools.m), [browser companion](https://github.com/yangsy57272/Paperwash/tree/main/BrowserExtension) and [native tests](https://github.com/yangsy57272/Paperwash/blob/main/Tests/StudioTests.m). [Technical documentation](https://github.com/yangsy57272/Paperwash#development).
 - **Vocab Adventure:** The study experience runs locally in the browser without an account, combining active recall and spaced practice in a single workflow. [Dashboard implementation](https://github.com/yangsy57272/vocab-adventure/blob/main/dashboard.js).
 
 TrueDraft and CollegeAtlas are cross-platform desktop apps for macOS, Windows and Linux. Both are tested with Vitest and Playwright and support English and Simplified Chinese.
@@ -78,7 +78,7 @@ TrueDraft and CollegeAtlas are cross-platform desktop apps for macOS, Windows an
 <!-- releases:start -->
 | Project | Latest release | Published |
 | :-- | :-- | :-- |
-| [Paperwash](https://github.com/yangsy57272/Paperwash) | [v0.7.0](https://github.com/yangsy57272/Paperwash/releases/tag/v0.7.0) | 2026-12-29 |
+| [Paperwash](https://github.com/yangsy57272/Paperwash) | [v0.8.0](https://github.com/yangsy57272/Paperwash/releases/tag/v0.8.0) | 2026-12-31 |
 | [TrueDraft](https://github.com/yangsy57272/TrueDraft) | [essays-v0.4.3](https://github.com/yangsy57272/TrueDraft/releases/tag/essays-v0.4.3) | 2026-12-28 |
 | [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) | [v0.3.4](https://github.com/yangsy57272/CollegeAtlas/releases/tag/v0.3.4) | 2026-12-28 |
 
