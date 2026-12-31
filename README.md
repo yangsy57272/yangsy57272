@@ -235,7 +235,7 @@ I built my personal website as an interactive portfolio of projects, research, p
 </a>
 
 <!-- activity:start -->
-<sub>**144** contributions in the last year · longest streak **5** days · recently pushed: [Paperwash](https://github.com/yangsy57272/Paperwash) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · updated 2026-12-30 from GitHub's API</sub>
+<sub>**147** contributions in the last year · longest streak **5** days · recently pushed: [Paperwash](https://github.com/yangsy57272/Paperwash) · [yangsy57272.github.io](https://github.com/yangsy57272/yangsy57272.github.io) · [CollegeAtlas](https://github.com/yangsy57272/CollegeAtlas) · updated 2026-12-31 from GitHub's API</sub>
 <!-- activity:end -->
 
 [Browse all repositories ↗](https://github.com/yangsy57272?tab=repositories)
